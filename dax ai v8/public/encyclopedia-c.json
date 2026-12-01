@@ -1,0 +1,129 @@
+{
+  "topics": [
+    {
+      "title": "Cactus",
+      "text": "A cactus is a plant that stores water in its thick stem and has spines instead of leaves. Most cacti grow in deserts and dry places.",
+      "keywords": "cactus desert plant spines water dry"
+    },
+    {
+      "title": "Cake",
+      "text": "A cake is a sweet baked food made from flour, eggs, sugar and fat. Cakes come in countless flavours and styles around the world.",
+      "keywords": "cake sweet baked food dessert flour"
+    },
+    {
+      "title": "Camel",
+      "text": "A camel is a large desert animal that can go for long periods without water. Its humps store fat, not water.",
+      "keywords": "camel desert animal humps dry hump"
+    },
+    {
+      "title": "Canada",
+      "text": "Canada is the second-largest country in the world. Its capital is Ottawa, and it has vast forests and many lakes.",
+      "keywords": "canada north america ottawa country"
+    },
+    {
+      "title": "Canal",
+      "text": "A canal is a man-made waterway used for transport or irrigation. The Panama Canal links the Atlantic and Pacific oceans.",
+      "keywords": "canal waterway water transport ship panama"
+    },
+    {
+      "title": "Candle",
+      "text": "A candle is a block of wax with a wick that burns to give light. Candles have been used for light for thousands of years.",
+      "keywords": "candle wax wick light flame"
+    },
+    {
+      "title": "Carbon dioxide",
+      "text": "Carbon dioxide is a gas made of carbon and oxygen. Animals breathe it out, and plants use it to make food.",
+      "keywords": "carbon dioxide co2 gas air plants breathing"
+    },
+    {
+      "title": "Caribbean Sea",
+      "text": "The Caribbean Sea is a warm sea bordered by islands and countries in the Americas. It is known for coral reefs and beaches.",
+      "keywords": "caribbean sea islands warm reef americas"
+    },
+    {
+      "title": "Castle",
+      "text": "A castle is a large fortified building, usually built in medieval times to defend against attack. Many castles are now popular tourist sites.",
+      "keywords": "castle fortress medieval building defence history"
+    },
+    {
+      "title": "Cat",
+      "text": "The cat is a small domestic mammal that is often kept as a pet. Cats are skilled hunters and belong to the same family as lions and tigers.",
+      "keywords": "cat pet mammal feline hunter family"
+    },
+    {
+      "title": "Caterpillar",
+      "text": "A caterpillar is the larva of a butterfly or moth. It eats leaves and grows until it forms a chrysalis or cocoon.",
+      "keywords": "caterpillar larva butterfly moth insect leaves"
+    },
+    {
+      "title": "Cave",
+      "text": "A cave is a natural hollow space in rock, usually formed by water wearing away stone over a long time.",
+      "keywords": "cave rock hollow underground water"
+    },
+    {
+      "title": "Chameleon",
+      "text": "A chameleon is a lizard that can change colour and has eyes that move independently. Many chameleons live in Africa and Madagascar.",
+      "keywords": "chameleon lizard colour change africa madagascar"
+    },
+    {
+      "title": "Cheese",
+      "text": "Cheese is a food made from milk that has been curdled and aged. There are hundreds of different types around the world.",
+      "keywords": "cheese dairy milk food curd"
+    },
+    {
+      "title": "Chemistry",
+      "text": "Chemistry is the science of substances, what they are made of, and how they change. Atoms and molecules are central to it.",
+      "keywords": "chemistry science substances atoms molecules reactions"
+    },
+    {
+      "title": "Chicken",
+      "text": "The chicken is a domestic bird kept for eggs and meat. It is descended from the red junglefowl of Southeast Asia.",
+      "keywords": "chicken hen bird egg farm domestic"
+    },
+    {
+      "title": "Cinema",
+      "text": "Cinema is the art of making films and the places where films are shown. The first public film screenings were in the 1890s.",
+      "keywords": "cinema film movie theatre screen"
+    },
+    {
+      "title": "Circus",
+      "text": "A circus is a travelling show with acrobats, clowns, animal acts and other performers. Circuses often perform under a large tent.",
+      "keywords": "circus show clown acrobat performer tent"
+    },
+    {
+      "title": "Clock",
+      "text": "A clock is a device that measures and displays time. Early clocks used the Sun, water or sand.",
+      "keywords": "clock time measure watch device"
+    },
+    {
+      "title": "Coal",
+      "text": "Coal is a black rock formed from ancient plant material compressed over millions of years. It is burned to produce energy.",
+      "keywords": "coal fuel energy black rock fossil"
+    },
+    {
+      "title": "Coconut",
+      "text": "The coconut is the fruit of the coconut palm. It contains a liquid called coconut water and white flesh that can be eaten.",
+      "keywords": "coconut palm fruit tropical water flesh"
+    },
+    {
+      "title": "Coffee",
+      "text": "Coffee is a drink made from roasted seeds called coffee beans. It contains caffeine, which is a natural stimulant.",
+      "keywords": "coffee drink beans caffeine roast"
+    },
+    {
+      "title": "Colony",
+      "text": "A colony is a group of animals or plants living together, such as an ant colony, or a territory ruled by another country.",
+      "keywords": "colony group animals ants territory"
+    },
+    {
+      "title": "Compass",
+      "text": "A compass is a tool that shows direction using a magnetised needle that points towards the magnetic north.",
+      "keywords": "compass direction north magnet navigation"
+    },
+    {
+      "title": "Coral",
+      "text": "Coral is a group of tiny animals that build hard skeletons, which form reefs. Corals are found in warm, shallow seas.",
+      "keywords": "coral reef sea animal skeleton"
+    }
+  ]
+}

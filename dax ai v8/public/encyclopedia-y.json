@@ -1,0 +1,129 @@
+{
+  "topics": [
+    {
+      "title": "Yacht",
+      "text": "A yacht is a large boat used for pleasure or racing.",
+      "keywords": "yacht boat sailing racing"
+    },
+    {
+      "title": "Yak",
+      "text": "The yak is a large, long-haired ox found in the Himalayas and Tibet.",
+      "keywords": "yak ox himalaya tibet hair"
+    },
+    {
+      "title": "Yam",
+      "text": "The yam is a starchy root vegetable grown in tropical regions.",
+      "keywords": "yam root vegetable tropical starch"
+    },
+    {
+      "title": "Yangtze River",
+      "text": "The Yangtze is the longest river in Asia and the third longest in the world.",
+      "keywords": "yangtze river asia china longest"
+    },
+    {
+      "title": "Yard (unit)",
+      "text": "A yard is a unit of length equal to three feet, or 0.9144 metres.",
+      "keywords": "yard unit length measure feet"
+    },
+    {
+      "title": "Yarn",
+      "text": "Yarn is spun thread used for knitting, crochet and weaving.",
+      "keywords": "yarn thread knitting wool"
+    },
+    {
+      "title": "Yawn",
+      "text": "A yawn is an involuntary deep breath with the mouth open, often when tired.",
+      "keywords": "yawn tired breathing mouth"
+    },
+    {
+      "title": "Yeast",
+      "text": "Yeast is a single-celled fungus used to make bread rise and to ferment beer.",
+      "keywords": "yeast fungus bread beer ferment"
+    },
+    {
+      "title": "Yellow fever",
+      "text": "Yellow fever is a viral disease spread by mosquitoes, which causes fever and jaundice.",
+      "keywords": "yellow fever disease mosquito virus"
+    },
+    {
+      "title": "Yellow River",
+      "text": "The Yellow River is a major river in northern China and the second longest river in the country.",
+      "keywords": "yellow river china north river"
+    },
+    {
+      "title": "Yellowstone National Park",
+      "text": "Yellowstone is a national park in the United States, known for its geysers and wildlife.",
+      "keywords": "yellowstone national park geyser wildlife usa"
+    },
+    {
+      "title": "Yemen",
+      "text": "Yemen is a country on the southern tip of the Arabian Peninsula. Its capital is Sanaa.",
+      "keywords": "yemen arabia sanaa country"
+    },
+    {
+      "title": "Yeti",
+      "text": "The yeti is a legendary ape-like creature said to live in the Himalayas.",
+      "keywords": "yeti legend himalaya ape myth"
+    },
+    {
+      "title": "Yew",
+      "text": "The yew is an evergreen tree with red berry-like fruits. Its seeds are poisonous.",
+      "keywords": "yew evergreen tree berries poisonous"
+    },
+    {
+      "title": "Yiddish",
+      "text": "Yiddish is a language developed by Jewish communities in Central and Eastern Europe.",
+      "keywords": "yiddish language jewish europe"
+    },
+    {
+      "title": "Yo-yo",
+      "text": "A yo-yo is a toy attached to a string that moves up and down as it is spun.",
+      "keywords": "yo-yo toy string spin"
+    },
+    {
+      "title": "Yoga",
+      "text": "Yoga is a practice of physical postures and breathing that began in ancient India.",
+      "keywords": "yoga exercise breathing india posture"
+    },
+    {
+      "title": "Yodel",
+      "text": "Yodel is a singing style that switches quickly between chest voice and falsetto.",
+      "keywords": "yodel singing voice music"
+    },
+    {
+      "title": "Yoghurt",
+      "text": "Yoghurt is a food made by fermenting milk with bacteria.",
+      "keywords": "yoghurt yogurt milk food bacteria"
+    },
+    {
+      "title": "Yolk",
+      "text": "The yolk is the yellow part of an egg that provides food for the developing young animal.",
+      "keywords": "yolk egg yellow food"
+    },
+    {
+      "title": "Year",
+      "text": "A year is the time it takes Earth to orbit the Sun once, about 365.25 days.",
+      "keywords": "year earth sun orbit time calendar"
+    },
+    {
+      "title": "Yorkshire",
+      "text": "Yorkshire is a large historic county in northern England.",
+      "keywords": "yorkshire england county north"
+    },
+    {
+      "title": "Yucatán",
+      "text": "The Yucatán is a peninsula in south-east Mexico, home to ancient Maya cities.",
+      "keywords": "yucatan mexico peninsula maya"
+    },
+    {
+      "title": "Yucca",
+      "text": "The yucca is a desert plant with spiky leaves and white flowers.",
+      "keywords": "yucca desert plant spiky leaves"
+    },
+    {
+      "title": "Yurt",
+      "text": "A yurt is a portable round tent with a felt covering, used by nomadic peoples of Central Asia.",
+      "keywords": "yurt tent nomad central asia"
+    }
+  ]
+}

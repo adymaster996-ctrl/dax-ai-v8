@@ -1,0 +1,129 @@
+{
+  "topics": [
+    {
+      "title": "Galaxy",
+      "text": "A galaxy is a huge system of stars, gas and dust held together by gravity. The Milky Way is the galaxy that contains Earth.",
+      "keywords": "galaxy stars space milky way gravity"
+    },
+    {
+      "title": "Garden",
+      "text": "A garden is an area of land used to grow plants, flowers or vegetables.",
+      "keywords": "garden plants flowers grow outdoor"
+    },
+    {
+      "title": "Garlic",
+      "text": "Garlic is a bulb plant from the onion family. Its cloves are used to add strong flavour to food.",
+      "keywords": "garlic bulb plant flavour food onion"
+    },
+    {
+      "title": "Gas",
+      "text": "Gas is a state of matter with no fixed shape or volume, spreading to fill its container.",
+      "keywords": "gas matter state air particles"
+    },
+    {
+      "title": "Gecko",
+      "text": "A gecko is a small lizard that can climb walls and ceilings, thanks to tiny hairs on its toes.",
+      "keywords": "gecko lizard climb toes wall reptile"
+    },
+    {
+      "title": "Gem",
+      "text": "A gem is a precious or semi-precious stone that has been cut and polished for use in jewellery.",
+      "keywords": "gem stone jewel precious crystal"
+    },
+    {
+      "title": "Geography",
+      "text": "Geography is the study of the Earth's landforms, climates, people and places.",
+      "keywords": "geography earth landforms climate places"
+    },
+    {
+      "title": "Germany",
+      "text": "Germany is a country in central Europe. Its capital is Berlin, and it has one of the largest economies in the world.",
+      "keywords": "germany berlin europe country economy"
+    },
+    {
+      "title": "Giraffe",
+      "text": "The giraffe is the tallest land animal. It has a very long neck and eats leaves from tall trees.",
+      "keywords": "giraffe tallest neck africa animal leaves"
+    },
+    {
+      "title": "Glacier",
+      "text": "A glacier is a large, slow-moving mass of ice formed from compacted snow over many years.",
+      "keywords": "glacier ice snow slow mountain"
+    },
+    {
+      "title": "Glass",
+      "text": "Glass is a hard, brittle material made by melting sand and other materials, then cooling them.",
+      "keywords": "glass material sand brittle transparent"
+    },
+    {
+      "title": "Gold",
+      "text": "Gold is a shiny yellow metal that does not rust. It has been valued for jewellery and coins for thousands of years.",
+      "keywords": "gold metal yellow jewellery precious"
+    },
+    {
+      "title": "Goose",
+      "text": "A goose is a large waterbird with a long neck. Geese often fly in V-shaped formations during migration.",
+      "keywords": "goose bird water migration neck"
+    },
+    {
+      "title": "Gorilla",
+      "text": "The gorilla is the largest living primate. Gorillas live in family groups in forests in central Africa.",
+      "keywords": "gorilla primate ape africa forest"
+    },
+    {
+      "title": "Grass",
+      "text": "Grass is a plant with narrow leaves and hollow stems. Grasses cover much of Earth's land.",
+      "keywords": "grass plant leaves field lawn"
+    },
+    {
+      "title": "Grasshopper",
+      "text": "A grasshopper is an insect that jumps using long back legs and makes a chirping sound by rubbing its legs or wings.",
+      "keywords": "grasshopper insect jump chirp legs"
+    },
+    {
+      "title": "Gravity",
+      "text": "Gravity is a force that pulls objects towards each other. It keeps us on the ground and keeps planets in orbit around the Sun.",
+      "keywords": "gravity force pull orbit newton"
+    },
+    {
+      "title": "Greece",
+      "text": "Greece is a country in southern Europe. Its capital is Athens, and it is known for its ancient history and islands.",
+      "keywords": "greece athens europe country islands"
+    },
+    {
+      "title": "Green energy",
+      "text": "Green energy is power from renewable sources, such as sunlight, wind and water, that causes less pollution.",
+      "keywords": "green energy renewable solar wind clean"
+    },
+    {
+      "title": "Grizzly bear",
+      "text": "The grizzly bear is a large brown bear that lives in North America. It has a hump of muscle on its shoulders.",
+      "keywords": "grizzly bear brown north america large"
+    },
+    {
+      "title": "Groundhog",
+      "text": "The groundhog is a rodent that lives in North America and digs burrows. It is also known as a woodchuck.",
+      "keywords": "groundhog rodent burrow north america woodchuck"
+    },
+    {
+      "title": "Guitar",
+      "text": "The guitar is a stringed instrument played by plucking or strumming its strings.",
+      "keywords": "guitar strings music instrument play"
+    },
+    {
+      "title": "Gull",
+      "text": "A gull is a seabird with long wings and webbed feet. Gulls are often seen near coasts.",
+      "keywords": "gull seabird coast wings bird"
+    },
+    {
+      "title": "Gymnastics",
+      "text": "Gymnastics is a sport that involves strength, balance and flexibility. Athletes perform on the floor, beam and apparatus.",
+      "keywords": "gymnastics sport strength balance flexibility"
+    },
+    {
+      "title": "Gazelle",
+      "text": "A gazelle is a slender, fast antelope that lives in Africa and Asia. Gazelles can run quickly to escape predators.",
+      "keywords": "gazelle antelope africa asia fast runner"
+    }
+  ]
+}

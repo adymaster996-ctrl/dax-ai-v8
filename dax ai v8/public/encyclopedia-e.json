@@ -1,0 +1,129 @@
+{
+  "topics": [
+    {
+      "title": "Eagle",
+      "text": "An eagle is a large bird of prey with strong talons and a hooked beak. Eagles have excellent eyesight.",
+      "keywords": "eagle bird prey talons hunter"
+    },
+    {
+      "title": "Earthworm",
+      "text": "An earthworm is a long, soft invertebrate that lives in soil. It helps keep soil healthy by mixing it and breaking down leaves.",
+      "keywords": "earthworm worm soil invertebrate garden"
+    },
+    {
+      "title": "Earthquake",
+      "text": "An earthquake is a sudden shaking of the ground caused by movement of tectonic plates.",
+      "keywords": "earthquake shaking ground plates tremor"
+    },
+    {
+      "title": "Eclipse",
+      "text": "An eclipse happens when one object in space blocks the light of another. A solar eclipse is when the Moon passes between Earth and the Sun.",
+      "keywords": "eclipse sun moon shadow solar lunar"
+    },
+    {
+      "title": "Ecology",
+      "text": "Ecology is the study of how living things interact with each other and with their environment.",
+      "keywords": "ecology environment living things study nature"
+    },
+    {
+      "title": "Egg",
+      "text": "An egg is a reproductive body laid by birds, reptiles and many other animals. Many eggs contain a yolk and white that provide food.",
+      "keywords": "egg bird yolk white food reptile"
+    },
+    {
+      "title": "Egypt",
+      "text": "Egypt is a country in north-east Africa. Its capital is Cairo, and it is home to the Nile River and ancient pyramids.",
+      "keywords": "egypt africa cairo nile pyramids country"
+    },
+    {
+      "title": "Electric car",
+      "text": "An electric car is a vehicle powered by a battery and an electric motor instead of a petrol engine.",
+      "keywords": "electric car battery vehicle motor transport"
+    },
+    {
+      "title": "Elephant",
+      "text": "The elephant is the largest land animal. It lives in Africa and Asia and uses its trunk to eat, drink and communicate.",
+      "keywords": "elephant trunk largest land animal africa"
+    },
+    {
+      "title": "Emperor penguin",
+      "text": "The emperor penguin is the tallest and heaviest penguin. It lives in Antarctica and survives the winter by huddling together.",
+      "keywords": "emperor penguin antarctica bird cold huddle"
+    },
+    {
+      "title": "Energy",
+      "text": "Energy is the ability to do work or cause change. It takes many forms, such as heat, light and movement.",
+      "keywords": "energy work heat light movement"
+    },
+    {
+      "title": "England",
+      "text": "England is a country that forms part of the United Kingdom. Its capital is London, and it is known for its history and countryside.",
+      "keywords": "england uk london country history"
+    },
+    {
+      "title": "Enzyme",
+      "text": "An enzyme is a protein that speeds up chemical reactions in living things. Digestive enzymes break down food.",
+      "keywords": "enzyme protein chemical digestion living"
+    },
+    {
+      "title": "Equator",
+      "text": "The Equator is an imaginary line around the middle of the Earth, halfway between the North and South Poles.",
+      "keywords": "equator imaginary line middle earth hemisphere"
+    },
+    {
+      "title": "Essay",
+      "text": "An essay is a short piece of writing that presents an argument or explores a topic from the writer's point of view.",
+      "keywords": "essay writing argument topic author"
+    },
+    {
+      "title": "Estonia",
+      "text": "Estonia is a country in northern Europe on the Baltic Sea. Its capital is Tallinn.",
+      "keywords": "estonia europe baltic tallinn country"
+    },
+    {
+      "title": "Ethiopia",
+      "text": "Ethiopia is a country in East Africa. Its capital is Addis Ababa, and it has one of the oldest written histories in Africa.",
+      "keywords": "ethiopia africa addis ababa country history"
+    },
+    {
+      "title": "Europe",
+      "text": "Europe is a continent that includes countries such as France, Germany and Italy. It is the second-smallest continent.",
+      "keywords": "europe continent france germany italy"
+    },
+    {
+      "title": "Evaporation",
+      "text": "Evaporation is when a liquid turns into a gas, for example when a puddle dries up in the sun.",
+      "keywords": "evaporation liquid gas water sun dry"
+    },
+    {
+      "title": "Everest",
+      "text": "Mount Everest is the highest mountain above sea level, at about 8,849 metres, in the Himalayas.",
+      "keywords": "everest mountain himalaya highest peak"
+    },
+    {
+      "title": "Evolution",
+      "text": "Evolution is the gradual change in living things over many generations. Traits that help survival are passed on more often.",
+      "keywords": "evolution change generations species survival"
+    },
+    {
+      "title": "Exercise",
+      "text": "Exercise is physical activity done to stay healthy and fit. It includes walking, running, swimming and playing sports.",
+      "keywords": "exercise fitness activity health sport"
+    },
+    {
+      "title": "Explorer",
+      "text": "An explorer is a person who travels to discover new places. Famous explorers include Marco Polo and Christopher Columbus.",
+      "keywords": "explorer travel discover history journey"
+    },
+    {
+      "title": "Eye",
+      "text": "The eye is an organ that detects light and allows us to see. Light enters through the pupil and is focused onto the retina.",
+      "keywords": "eye vision see light retina pupil"
+    },
+    {
+      "title": "Eyebrow",
+      "text": "An eyebrow is the strip of hair above the eye that helps protect it from sweat and dirt.",
+      "keywords": "eyebrow hair eye face protect"
+    }
+  ]
+}

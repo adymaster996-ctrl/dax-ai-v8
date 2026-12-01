@@ -1,0 +1,129 @@
+{
+  "topics": [
+    {
+      "title": "Jackal",
+      "text": "A jackal is a small wild dog native to Africa and Asia. Jackals hunt small animals and eat scraps.",
+      "keywords": "jackal dog wild africa asia scavenger"
+    },
+    {
+      "title": "Jam",
+      "text": "Jam is a sweet spread made by cooking fruit with sugar until it thickens.",
+      "keywords": "jam sweet spread fruit sugar"
+    },
+    {
+      "title": "Jaguar",
+      "text": "The jaguar is a large spotted cat of the Americas. It is a strong swimmer that lives mainly in rainforests.",
+      "keywords": "jaguar cat spots americas rainforest"
+    },
+    {
+      "title": "Jasmine",
+      "text": "Jasmine is a climbing or shrub plant with fragrant flowers, used in perfume and tea.",
+      "keywords": "jasmine plant flower fragrant perfume"
+    },
+    {
+      "title": "Javelin",
+      "text": "Javelin is a throwing event in which athletes throw a long spear as far as possible.",
+      "keywords": "javelin throw spear athletics sport"
+    },
+    {
+      "title": "Jazz",
+      "text": "Jazz is a music style that began in African American communities in the late 1800s and early 1900s, known for improvisation.",
+      "keywords": "jazz music style improvisation band"
+    },
+    {
+      "title": "Jeans",
+      "text": "Jeans are strong trousers made of denim, a cotton fabric.",
+      "keywords": "jeans trousers denim cotton clothes"
+    },
+    {
+      "title": "Jellyfish",
+      "text": "A jellyfish is a sea animal with a bell-shaped body and tentacles. It has no brain or heart.",
+      "keywords": "jellyfish sea animal tentacles ocean"
+    },
+    {
+      "title": "Jerboa",
+      "text": "A jerboa is a small desert rodent with very long hind legs that it uses to jump.",
+      "keywords": "jerboa rodent desert jump legs"
+    },
+    {
+      "title": "Jerusalem",
+      "text": "Jerusalem is an ancient city in the Middle East that is sacred to Judaism, Christianity and Islam.",
+      "keywords": "jerusalem ancient city religion middle east"
+    },
+    {
+      "title": "Jet engine",
+      "text": "A jet engine powers an aircraft by pushing air out behind it, which moves the aircraft forward.",
+      "keywords": "jet engine aircraft plane thrust air"
+    },
+    {
+      "title": "Jet stream",
+      "text": "The jet stream is a band of fast winds high in the atmosphere that affects weather patterns.",
+      "keywords": "jet stream wind atmosphere weather high"
+    },
+    {
+      "title": "Jewellery",
+      "text": "Jewellery is decorative items worn on the body, such as rings, necklaces and bracelets.",
+      "keywords": "jewellery jewelry rings necklace decoration"
+    },
+    {
+      "title": "Jigsaw puzzle",
+      "text": "A jigsaw puzzle is a picture cut into interlocking pieces that must be fitted back together.",
+      "keywords": "jigsaw puzzle pieces picture game"
+    },
+    {
+      "title": "Joint",
+      "text": "A joint is a place where two bones meet, allowing movement, such as the knee or elbow.",
+      "keywords": "joint bone knee elbow body movement"
+    },
+    {
+      "title": "Jockey",
+      "text": "A jockey is a person who rides horses in races.",
+      "keywords": "jockey horse racing rider"
+    },
+    {
+      "title": "Journalism",
+      "text": "Journalism is the work of gathering, checking and reporting news and information.",
+      "keywords": "journalism news reporting writing media"
+    },
+    {
+      "title": "Judaism",
+      "text": "Judaism is one of the world's oldest monotheistic religions, with its own sacred texts and traditions.",
+      "keywords": "judaism religion jewish monotheistic faith"
+    },
+    {
+      "title": "Judo",
+      "text": "Judo is a Japanese martial art that uses throws and holds. It has been an Olympic sport since 1964.",
+      "keywords": "judo martial art japan throw olympic"
+    },
+    {
+      "title": "Juggling",
+      "text": "Juggling is keeping several objects in the air by tossing and catching them in turn.",
+      "keywords": "juggling balls tossing catching circus"
+    },
+    {
+      "title": "Juice",
+      "text": "Juice is the liquid extracted from fruits or vegetables.",
+      "keywords": "juice drink fruit vegetable liquid"
+    },
+    {
+      "title": "Juniper",
+      "text": "Juniper is an evergreen shrub with blue berries, which are used to flavour gin.",
+      "keywords": "juniper evergreen shrub berries gin"
+    },
+    {
+      "title": "Jungle",
+      "text": "A jungle is a dense tropical forest with thick plant growth.",
+      "keywords": "jungle forest tropical dense plants"
+    },
+    {
+      "title": "Jordan",
+      "text": "Jordan is a country in Western Asia. Its capital is Amman.",
+      "keywords": "jordan asia amman country middle east"
+    },
+    {
+      "title": "Jet lag",
+      "text": "Jet lag is tiredness and confusion caused by travelling quickly across several time zones, which upsets the body clock.",
+      "keywords": "jet lag travel time zone tired body clock flight"
+    }
+  ]
+}

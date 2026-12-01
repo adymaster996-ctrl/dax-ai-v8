@@ -1,0 +1,129 @@
+{
+  "topics": [
+    {
+      "title": "Rabbit",
+      "text": "The rabbit is a small mammal with long ears and a short tail. It lives in burrows and can run fast.",
+      "keywords": "rabbit mammal burrow ears hop"
+    },
+    {
+      "title": "Raccoon",
+      "text": "The raccoon is a small North American mammal with a bushy ringed tail and dark markings around its eyes.",
+      "keywords": "raccoon mammal north america tail"
+    },
+    {
+      "title": "Radio",
+      "text": "A radio is a device that receives sound broadcasts sent through radio waves.",
+      "keywords": "radio sound broadcast waves device"
+    },
+    {
+      "title": "Rain",
+      "text": "Rain is water droplets that fall from clouds when they become too heavy to stay in the air.",
+      "keywords": "rain water cloud weather droplets"
+    },
+    {
+      "title": "Rat",
+      "text": "The rat is a small rodent with a long tail. Many species live in towns and cities around the world.",
+      "keywords": "rat rodent tail animal city"
+    },
+    {
+      "title": "Raspberry",
+      "text": "The raspberry is a small red berry that grows on prickly canes.",
+      "keywords": "raspberry berry fruit red canes"
+    },
+    {
+      "title": "Rattlesnake",
+      "text": "The rattlesnake is a venomous snake named for the rattle at the end of its tail.",
+      "keywords": "rattlesnake snake venom rattle tail"
+    },
+    {
+      "title": "Recycling",
+      "text": "Recycling is processing used materials so they can be made into new products.",
+      "keywords": "recycling waste materials reuse environment"
+    },
+    {
+      "title": "Reindeer",
+      "text": "The reindeer is a deer from northern regions in which both males and females grow antlers. It is also called caribou in North America.",
+      "keywords": "reindeer deer antlers arctic caribou"
+    },
+    {
+      "title": "Reservoir",
+      "text": "A reservoir is a large artificial or natural lake used to store water for drinking, farming or power.",
+      "keywords": "reservoir water store lake dam"
+    },
+    {
+      "title": "Rhinoceros",
+      "text": "The rhinoceros is a large plant-eating mammal with thick skin and one or two horns.",
+      "keywords": "rhinoceros rhino horn mammal africa asia"
+    },
+    {
+      "title": "Rhubarb",
+      "text": "Rhubarb is a plant with thick red or green stalks that are usually cooked and eaten like fruit.",
+      "keywords": "rhubarb plant stalk cooked fruit"
+    },
+    {
+      "title": "Robin",
+      "text": "The robin is a small songbird with an orange-red breast that is common in gardens.",
+      "keywords": "robin bird songbird garden red breast"
+    },
+    {
+      "title": "Robot",
+      "text": "A robot is a machine that can carry out tasks automatically, often guided by a computer.",
+      "keywords": "robot machine automatic computer technology"
+    },
+    {
+      "title": "Rock",
+      "text": "A rock is a naturally formed solid made of one or more minerals.",
+      "keywords": "rock stone mineral geology solid"
+    },
+    {
+      "title": "Rocket",
+      "text": "A rocket is a vehicle propelled by burning fuel that can travel into space.",
+      "keywords": "rocket space fuel launch vehicle"
+    },
+    {
+      "title": "Roller coaster",
+      "text": "A roller coaster is an amusement ride on a track with sudden climbs, drops and turns.",
+      "keywords": "roller coaster ride amusement park track"
+    },
+    {
+      "title": "Rome",
+      "text": "Rome is the capital of Italy and was once the centre of the Roman Empire.",
+      "keywords": "rome italy capital roman empire"
+    },
+    {
+      "title": "Rope",
+      "text": "A rope is a thick, strong cord made by twisting fibres together.",
+      "keywords": "rope cord fibre strong knot"
+    },
+    {
+      "title": "Rose",
+      "text": "The rose is a flowering shrub with fragrant flowers and thorny stems.",
+      "keywords": "rose flower shrub fragrant thorn"
+    },
+    {
+      "title": "Rowing",
+      "text": "Rowing is a sport in which athletes move boats through water using oars.",
+      "keywords": "rowing boat oars sport water race"
+    },
+    {
+      "title": "Rubber",
+      "text": "Rubber is an elastic material obtained from the sap of rubber trees, or made synthetically.",
+      "keywords": "rubber elastic latex tree material"
+    },
+    {
+      "title": "Rugby",
+      "text": "Rugby is a team sport played with an oval ball, in which players carry and pass the ball to score tries.",
+      "keywords": "rugby sport ball team try"
+    },
+    {
+      "title": "Ruby",
+      "text": "A ruby is a red gemstone, a type of corundum.",
+      "keywords": "ruby gem red jewel stone"
+    },
+    {
+      "title": "Russia",
+      "text": "Russia is the largest country in the world by area, spanning Eastern Europe and northern Asia. Its capital is Moscow.",
+      "keywords": "russia moscow europe asia country"
+    }
+  ]
+}

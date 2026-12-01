@@ -1,0 +1,129 @@
+{
+  "topics": [
+    {
+      "title": "Panda",
+      "text": "The giant panda is a black and white bear from China that eats mostly bamboo.",
+      "keywords": "panda bear china bamboo black white"
+    },
+    {
+      "title": "Parrot",
+      "text": "The parrot is a colourful bird with a curved beak that can mimic human speech.",
+      "keywords": "parrot bird colourful speech beak"
+    },
+    {
+      "title": "Paris",
+      "text": "Paris is the capital of France, on the River Seine.",
+      "keywords": "paris france capital seine city"
+    },
+    {
+      "title": "Pasta",
+      "text": "Pasta is a food made from dough of wheat flour, shaped and cooked in boiling water.",
+      "keywords": "pasta food flour italy noodles"
+    },
+    {
+      "title": "Peacock",
+      "text": "The peacock is the male peafowl. It has a large, colourful tail that it fans out to attract mates.",
+      "keywords": "peacock bird tail colourful peafowl"
+    },
+    {
+      "title": "Peanut",
+      "text": "The peanut is a legume that grows underground and is often eaten as a snack.",
+      "keywords": "peanut legume nut snack"
+    },
+    {
+      "title": "Pearl",
+      "text": "A pearl is a smooth, round gem formed inside the shell of a mollusc.",
+      "keywords": "pearl gem oyster shell jewel"
+    },
+    {
+      "title": "Pebble",
+      "text": "A pebble is a small, smooth stone worn down by water or waves.",
+      "keywords": "pebble stone smooth beach"
+    },
+    {
+      "title": "Pelican",
+      "text": "The pelican is a large water bird with a long bill that scoops up fish.",
+      "keywords": "pelican bird water bill fish"
+    },
+    {
+      "title": "Pencil",
+      "text": "A pencil is a writing tool with a core of graphite inside a wooden casing.",
+      "keywords": "pencil writing graphite drawing"
+    },
+    {
+      "title": "Peru",
+      "text": "Peru is a country in western South America. Its capital is Lima, and it is home to Machu Picchu.",
+      "keywords": "peru south america lima machu picchu"
+    },
+    {
+      "title": "Pig",
+      "text": "The pig is a farm mammal raised for meat. Pigs are intelligent and social animals.",
+      "keywords": "pig farm mammal meat intelligent"
+    },
+    {
+      "title": "Pigeon",
+      "text": "The pigeon is a bird found in towns and countryside around the world.",
+      "keywords": "pigeon bird city park"
+    },
+    {
+      "title": "Pine tree",
+      "text": "The pine is an evergreen conifer with needle-like leaves and woody cones.",
+      "keywords": "pine tree evergreen conifer cones needles"
+    },
+    {
+      "title": "Pineapple",
+      "text": "The pineapple is a tropical fruit with spiky skin and sweet yellow flesh.",
+      "keywords": "pineapple fruit tropical sweet yellow"
+    },
+    {
+      "title": "Poland",
+      "text": "Poland is a country in central Europe. Its capital is Warsaw.",
+      "keywords": "poland europe warsaw country"
+    },
+    {
+      "title": "Polar bear",
+      "text": "The polar bear is a large white bear of the Arctic that hunts seals on the sea ice.",
+      "keywords": "polar bear arctic ice seal white"
+    },
+    {
+      "title": "Pond",
+      "text": "A pond is a small body of still fresh water, usually smaller than a lake.",
+      "keywords": "pond water small still lake"
+    },
+    {
+      "title": "Porcupine",
+      "text": "The porcupine is a rodent covered in sharp quills for protection.",
+      "keywords": "porcupine rodent quills spines animal"
+    },
+    {
+      "title": "Portugal",
+      "text": "Portugal is a country in south-western Europe. Its capital is Lisbon.",
+      "keywords": "portugal europe lisbon country"
+    },
+    {
+      "title": "Potato",
+      "text": "The potato is a starchy vegetable that grows underground as a tuber.",
+      "keywords": "potato vegetable starch tuber"
+    },
+    {
+      "title": "Pottery",
+      "text": "Pottery is objects made from clay that are shaped and then baked in a kiln.",
+      "keywords": "pottery clay kiln ceramics"
+    },
+    {
+      "title": "Prairie",
+      "text": "A prairie is a large area of flat grassland with few trees.",
+      "keywords": "prairie grassland flat plains"
+    },
+    {
+      "title": "Puffin",
+      "text": "The puffin is a seabird with a colourful bill that nests in burrows on coastal cliffs.",
+      "keywords": "puffin seabird bill coast burrow"
+    },
+    {
+      "title": "Pyramid",
+      "text": "A pyramid is a structure with a square base and triangular sides that meet at a point. Egyptian pyramids were built as tombs.",
+      "keywords": "pyramid egypt tomb structure ancient"
+    }
+  ]
+}

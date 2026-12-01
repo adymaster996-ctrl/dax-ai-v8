@@ -1,0 +1,129 @@
+{
+  "topics": [
+    {
+      "title": "Wales",
+      "text": "Wales is a country that forms part of the United Kingdom. Its capital is Cardiff.",
+      "keywords": "wales uk cardiff country"
+    },
+    {
+      "title": "Walrus",
+      "text": "The walrus is a large Arctic marine mammal with long tusks and whiskers.",
+      "keywords": "walrus arctic tusk mammal sea"
+    },
+    {
+      "title": "Wall",
+      "text": "A wall is an upright structure that divides or encloses an area.",
+      "keywords": "wall structure building divide"
+    },
+    {
+      "title": "Wardrobe",
+      "text": "A wardrobe is a large cupboard used for storing clothes.",
+      "keywords": "wardrobe cupboard clothes storage furniture"
+    },
+    {
+      "title": "Warsaw",
+      "text": "Warsaw is the capital of Poland.",
+      "keywords": "warsaw poland capital city"
+    },
+    {
+      "title": "Wasp",
+      "text": "A wasp is a stinging insect, often with a narrow waist. Some wasps live in social colonies.",
+      "keywords": "wasp insect sting colony"
+    },
+    {
+      "title": "Waterfall",
+      "text": "A waterfall is water falling vertically over a steep drop in a river or stream.",
+      "keywords": "waterfall water river drop cliff"
+    },
+    {
+      "title": "Waves",
+      "text": "Waves are disturbances that carry energy through a material. Ocean waves are caused mainly by wind.",
+      "keywords": "waves ocean energy wind sea"
+    },
+    {
+      "title": "Weather",
+      "text": "Weather is the condition of the atmosphere at a particular time and place, such as rain, wind or sunshine.",
+      "keywords": "weather rain wind sunshine atmosphere"
+    },
+    {
+      "title": "Wellington",
+      "text": "Wellington is the capital of New Zealand.",
+      "keywords": "wellington new zealand capital city"
+    },
+    {
+      "title": "Wetland",
+      "text": "A wetland is an area of land that is saturated with water, such as a marsh or swamp.",
+      "keywords": "wetland marsh swamp water habitat"
+    },
+    {
+      "title": "Whale",
+      "text": "The whale is a large marine mammal that breathes air through a blowhole.",
+      "keywords": "whale mammal ocean blowhole sea"
+    },
+    {
+      "title": "Wheat",
+      "text": "Wheat is a cereal grass grown for its grain, which is used to make flour.",
+      "keywords": "wheat grain cereal flour crop"
+    },
+    {
+      "title": "Wheel",
+      "text": "A wheel is a circular object that turns on an axle and is one of the simple machines.",
+      "keywords": "wheel axle circle machine"
+    },
+    {
+      "title": "Wind turbine",
+      "text": "A wind turbine is a machine that turns the energy of the wind into electricity.",
+      "keywords": "wind turbine energy electricity renewable"
+    },
+    {
+      "title": "Wine",
+      "text": "Wine is an alcoholic drink made by fermenting grapes.",
+      "keywords": "wine grapes drink alcohol"
+    },
+    {
+      "title": "Wolf",
+      "text": "The wolf is a wild canine that lives and hunts in packs.",
+      "keywords": "wolf canine pack hunt"
+    },
+    {
+      "title": "Wombat",
+      "text": "The wombat is a burrowing marsupial native to Australia.",
+      "keywords": "wombat marsupial australia burrow"
+    },
+    {
+      "title": "Wood",
+      "text": "Wood is material from the trunks and branches of trees.",
+      "keywords": "wood tree material timber"
+    },
+    {
+      "title": "Wool",
+      "text": "Wool is the fibre from the coats of sheep and other animals, used to make clothes.",
+      "keywords": "wool sheep fibre clothes"
+    },
+    {
+      "title": "Woodpecker",
+      "text": "The woodpecker is a bird that drills into tree bark to find insects.",
+      "keywords": "woodpecker bird tree bark insects"
+    },
+    {
+      "title": "Worm",
+      "text": "A worm is a soft-bodied animal without limbs, such as the earthworm.",
+      "keywords": "worm soft body earthworm"
+    },
+    {
+      "title": "Wrestling",
+      "text": "Wrestling is a sport in which two opponents grapple to pin each other down.",
+      "keywords": "wrestling sport grapple pin"
+    },
+    {
+      "title": "Wren (bird)",
+      "text": "The wren is a small brown songbird known for its loud song.",
+      "keywords": "wren bird songbird brown"
+    },
+    {
+      "title": "Washington, D.C.",
+      "text": "Washington, D.C. is the capital of the United States of America.",
+      "keywords": "washington dc capital usa united states"
+    }
+  ]
+}

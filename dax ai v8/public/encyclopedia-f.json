@@ -1,0 +1,129 @@
+{
+  "topics": [
+    {
+      "title": "Factory",
+      "text": "A factory is a building where goods are made, often using machines and workers.",
+      "keywords": "factory building production goods machines"
+    },
+    {
+      "title": "Falcon",
+      "text": "A falcon is a fast bird of prey with pointed wings. The peregrine falcon is the fastest animal in a dive.",
+      "keywords": "falcon bird prey fast wings hunter"
+    },
+    {
+      "title": "Farm",
+      "text": "A farm is land used to grow crops or raise animals for food and other products.",
+      "keywords": "farm land crops animals food agriculture"
+    },
+    {
+      "title": "Feather",
+      "text": "A feather is a light structure that grows from a bird's skin. Feathers help birds fly and keep them warm.",
+      "keywords": "feather bird wing skin fly"
+    },
+    {
+      "title": "Fern",
+      "text": "A fern is a plant that reproduces with spores instead of seeds and has large, feathery leaves called fronds.",
+      "keywords": "fern plant spores fronds forest"
+    },
+    {
+      "title": "Festival",
+      "text": "A festival is a celebration, often held once a year, with music, food, games or religious activities.",
+      "keywords": "festival celebration event music culture"
+    },
+    {
+      "title": "Fire",
+      "text": "Fire is the chemical reaction of burning, which gives off heat and light. It needs fuel, oxygen and heat to keep burning.",
+      "keywords": "fire burn heat light oxygen fuel flame"
+    },
+    {
+      "title": "Fish",
+      "text": "A fish is an aquatic animal with gills and fins. Most fish are cold-blooded and live in water.",
+      "keywords": "fish water gills fins aquatic"
+    },
+    {
+      "title": "Flag",
+      "text": "A flag is a piece of cloth with a design that represents a country, group or organisation.",
+      "keywords": "flag country symbol cloth design nation"
+    },
+    {
+      "title": "Flood",
+      "text": "A flood is an overflow of water onto land that is usually dry. Floods can be caused by heavy rain or rising rivers.",
+      "keywords": "flood water rain river overflow"
+    },
+    {
+      "title": "Flower",
+      "text": "A flower is the reproductive part of a plant. Many flowers attract insects that help with pollination.",
+      "keywords": "flower plant pollination petals"
+    },
+    {
+      "title": "Food chain",
+      "text": "A food chain shows how energy passes from one living thing to another, starting with plants.",
+      "keywords": "food chain energy plants eat predator"
+    },
+    {
+      "title": "Forest",
+      "text": "A forest is a large area covered mainly with trees. Forests are home to many animals and help clean the air.",
+      "keywords": "forest trees woodland habitat nature"
+    },
+    {
+      "title": "Fox",
+      "text": "A fox is a small wild mammal with a bushy tail and pointed ears. The red fox is the most widespread wild carnivore.",
+      "keywords": "fox mammal wild bushy tail carnivore"
+    },
+    {
+      "title": "France",
+      "text": "France is a country in Western Europe. Its capital is Paris, and it is known for its food, art and history.",
+      "keywords": "france paris europe country french"
+    },
+    {
+      "title": "Frog",
+      "text": "A frog is an amphibian with smooth skin and long back legs for jumping. Frogs lay eggs in water.",
+      "keywords": "frog amphibian jump pond water eggs"
+    },
+    {
+      "title": "Frost",
+      "text": "Frost is a thin layer of ice crystals that forms on surfaces when the temperature falls below freezing.",
+      "keywords": "frost ice cold winter crystals freeze"
+    },
+    {
+      "title": "Fruit",
+      "text": "A fruit is the part of a plant that contains seeds. Examples include apples, bananas and tomatoes.",
+      "keywords": "fruit plant seeds food sweet"
+    },
+    {
+      "title": "Fungus",
+      "text": "A fungus is a living thing that is not a plant or animal. Mushrooms, yeasts and moulds are types of fungi.",
+      "keywords": "fungus fungi mushroom mould yeast"
+    },
+    {
+      "title": "Flute",
+      "text": "A flute is a woodwind instrument played by blowing across a hole. Its pitch changes when the player covers different holes.",
+      "keywords": "flute woodwind instrument music blow"
+    },
+    {
+      "title": "Fog",
+      "text": "Fog is a cloud at ground level made of tiny water droplets. It makes it hard to see far.",
+      "keywords": "fog cloud water droplets visibility mist"
+    },
+    {
+      "title": "Fossil",
+      "text": "A fossil is the preserved remains or traces of an ancient plant or animal, usually found in rock.",
+      "keywords": "fossil remains ancient rock dinosaur history"
+    },
+    {
+      "title": "Fuel",
+      "text": "A fuel is a material that stores energy that can be released by burning or a chemical reaction. Examples include wood, coal and petrol.",
+      "keywords": "fuel energy burn petrol coal wood"
+    },
+    {
+      "title": "Forest fire",
+      "text": "A forest fire is an uncontrolled fire that spreads across woodland. It can be caused by lightning or people.",
+      "keywords": "forest fire wildfire woodland burn danger"
+    },
+    {
+      "title": "Fountain",
+      "text": "A fountain is a structure that pushes water into the air through a nozzle, often as a decoration.",
+      "keywords": "fountain water nozzle decoration spray"
+    }
+  ]
+}

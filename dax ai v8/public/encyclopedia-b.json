@@ -1,0 +1,254 @@
+{
+  "topics": [
+    {
+      "title": "Badger",
+      "text": "A badger is a stocky burrowing mammal with a striped face. Badgers live in underground homes called setts.",
+      "keywords": "badger mammal burrow sett striped animal"
+    },
+    {
+      "title": "Ballet",
+      "text": "Ballet is a classical dance form that uses precise movements, pointed feet and graceful lifts. It began in the Italian and French courts in the 1500s and 1600s.",
+      "keywords": "ballet dance classical performance pointe art"
+    },
+    {
+      "title": "Bamboo",
+      "text": "Bamboo is a fast-growing giant grass that can grow more than a metre in a day in some species. It is used for building, food and paper.",
+      "keywords": "bamboo grass plant fast growing panda building"
+    },
+    {
+      "title": "Banana",
+      "text": "The banana is a long, curved fruit that grows in large clusters on tall herbaceous plants. It is a good source of potassium.",
+      "keywords": "banana fruit yellow potassium tropical food"
+    },
+    {
+      "title": "Banknote",
+      "text": "A banknote is a piece of paper money issued by a government or central bank. Modern notes include security features to prevent forgery.",
+      "keywords": "banknote money paper currency bank notes cash"
+    },
+    {
+      "title": "Bagpipes",
+      "text": "Bagpipes are a wind instrument that uses a bag to store air, which is pushed through pipes to produce sound. They are closely associated with Scotland.",
+      "keywords": "bagpipes instrument music scotland wind pipes"
+    },
+    {
+      "title": "Barometer",
+      "text": "A barometer is an instrument that measures air pressure. Changes in air pressure can help predict weather.",
+      "keywords": "barometer air pressure weather instrument measure"
+    },
+    {
+      "title": "Baseball",
+      "text": "Baseball is a bat-and-ball sport played between two teams of nine players on a diamond-shaped field. It is especially popular in the United States and Japan.",
+      "keywords": "baseball sport bat ball diamond team usa japan"
+    },
+    {
+      "title": "Basalt",
+      "text": "Basalt is a dark, fine-grained volcanic rock. It forms when lava cools quickly at or near the surface.",
+      "keywords": "basalt rock volcanic lava dark geology"
+    },
+    {
+      "title": "Bat",
+      "text": "Bats are the only mammals that can truly fly. Most species hunt insects at night, using echolocation to find their way.",
+      "keywords": "bat bats flying mammal night echolocation insects"
+    },
+    {
+      "title": "Bear",
+      "text": "Bears are large, strong mammals with thick fur and a short tail. Species include the brown bear, black bear and polar bear.",
+      "keywords": "bear bears mammal fur polar brown black"
+    },
+    {
+      "title": "Beaver",
+      "text": "A beaver is a large rodent that builds dams across streams using branches, mud and stones. Its dams create ponds for safe homes.",
+      "keywords": "beaver rodent dam pond water animal builds"
+    },
+    {
+      "title": "Beetle",
+      "text": "Beetles are insects with hard front wings that protect their back wings. They make up the largest group of known animal species.",
+      "keywords": "beetle insect hard wings species group"
+    },
+    {
+      "title": "Belgium",
+      "text": "Belgium is a small country in north-western Europe. Its capital is Brussels, and it is known for chocolate, waffles and beer.",
+      "keywords": "belgium europe brussels chocolate waffles country"
+    },
+    {
+      "title": "Bell",
+      "text": "A bell is a hollow metal object that makes a ringing sound when struck. Bells have been used for religious, civic and signalling purposes for centuries.",
+      "keywords": "bell ring metal sound signal church"
+    },
+    {
+      "title": "Bengal tiger",
+      "text": "The Bengal tiger is the most common tiger subspecies. It lives mainly in India, Bangladesh and Nepal, and it is the national animal of Bangladesh.",
+      "keywords": "bengal tiger tiger india bangladesh cat big cat"
+    },
+    {
+      "title": "Berlin",
+      "text": "Berlin is the capital and largest city of Germany. It has a long history, and its Berlin Wall fell in 1989.",
+      "keywords": "berlin germany capital city wall history"
+    },
+    {
+      "title": "Bhutan",
+      "text": "Bhutan is a small country in the Himalayas, between China and India. It measures national happiness and is known for its mountains and monasteries.",
+      "keywords": "bhutan himalaya country asia monastery happiness"
+    },
+    {
+      "title": "Blizzard",
+      "text": "A blizzard is a severe snowstorm with strong winds and very low visibility. It is most common in polar and mountain regions.",
+      "keywords": "blizzard snow storm wind winter cold visibility"
+    },
+    {
+      "title": "Blue whale",
+      "text": "The blue whale is the largest animal known to have ever lived. It can grow longer than 30 metres and feeds mainly on tiny shrimp-like animals called krill.",
+      "keywords": "blue whale largest animal ocean krill sea mammal"
+    },
+    {
+      "title": "Board game",
+      "text": "A board game is a game played on a flat surface with pieces that move according to rules. Examples include chess, Monopoly and Ludo.",
+      "keywords": "board game chess monopoly ludo play pieces"
+    },
+    {
+      "title": "Bolivia",
+      "text": "Bolivia is a landlocked country in central South America. Its capital is Sucre, and it is home to Lake Titicaca and part of the Andes.",
+      "keywords": "bolivia south america andes lake titicaca landlocked"
+    },
+    {
+      "title": "Bonsai",
+      "text": "Bonsai is the Japanese art of growing small trees in shallow pots. Artists shape and prune the trees to keep them small.",
+      "keywords": "bonsai tree japan art pot small prune plant"
+    },
+    {
+      "title": "Book",
+      "text": "A book is a set of printed or written pages bound together. Books are used to tell stories and share information.",
+      "keywords": "book books pages story reading printed"
+    },
+    {
+      "title": "Botswana",
+      "text": "Botswana is a country in southern Africa. Much of its land is covered by the Kalahari Desert, and it is known for its wildlife.",
+      "keywords": "botswana africa kalahari desert wildlife country"
+    },
+    {
+      "title": "Brass",
+      "text": "Brass is a metal alloy made mainly of copper and zinc. It is used in musical instruments, locks and decorations.",
+      "keywords": "brass metal copper zinc alloy instrument"
+    },
+    {
+      "title": "Bread",
+      "text": "Bread is a food made by mixing flour and water and baking the dough. It is one of the oldest prepared foods and has many varieties around the world.",
+      "keywords": "bread food flour baking dough yeast"
+    },
+    {
+      "title": "Bridge",
+      "text": "A bridge is a structure built over a river, valley or road to carry people or vehicles. Famous types include suspension, arch and beam bridges.",
+      "keywords": "bridge structure river road transport engineering"
+    },
+    {
+      "title": "Brussels",
+      "text": "Brussels is the capital of Belgium. It is home to the headquarters of several major international organisations.",
+      "keywords": "brussels belgium capital city europe"
+    },
+    {
+      "title": "Bronze",
+      "text": "Bronze is a metal alloy made mainly of copper and tin. It is stronger than copper and was used to make tools and weapons.",
+      "keywords": "bronze metal copper tin alloy tools"
+    },
+    {
+      "title": "Bronze Age",
+      "text": "The Bronze Age was a period in history when people began using bronze to make tools and weapons. It began around 3300 BCE in parts of the Middle East.",
+      "keywords": "bronze age history prehistory tools metal civilisation"
+    },
+    {
+      "title": "Buddhism",
+      "text": "Buddhism is a religion and philosophy that began in India with the teachings of Siddhartha Gautama, the Buddha. It focuses on compassion and the end of suffering.",
+      "keywords": "buddhism buddha religion philosophy teachings india"
+    },
+    {
+      "title": "Buffalo",
+      "text": "Buffaloes are large, strong animals related to cattle. Water buffaloes live in Asia, and African buffaloes live in grasslands.",
+      "keywords": "buffalo bison cattle animal large africa asia"
+    },
+    {
+      "title": "Bulgaria",
+      "text": "Bulgaria is a country in south-east Europe on the Black Sea. Its capital is Sofia, and it is known for its mountains and yoghurt.",
+      "keywords": "bulgaria europe sofia black sea yoghurt country"
+    },
+    {
+      "title": "Bumblebee",
+      "text": "Bumblebees are large, fuzzy bees that live in small colonies. They are important pollinators, and they can fly in cold weather.",
+      "keywords": "bumblebee bee pollinator fuzzy flower insect"
+    },
+    {
+      "title": "Bus",
+      "text": "A bus is a large road vehicle that carries many passengers on fixed routes. Buses can run on diesel, electricity or other fuels.",
+      "keywords": "bus vehicle transport passengers road route"
+    },
+    {
+      "title": "Butterfly",
+      "text": "A butterfly is an insect with large, colourful wings. It starts life as a caterpillar, then goes through a pupa stage before becoming an adult.",
+      "keywords": "butterfly insect wings caterpillar pupa colourful"
+    },
+    {
+      "title": "Bobcat",
+      "text": "The bobcat is a medium-sized wild cat with short, tufted ears. It lives across North America in forests, deserts and mountains.",
+      "keywords": "bobcat wild cat north america lynx forest"
+    },
+    {
+      "title": "Boomerang",
+      "text": "A boomerang is a curved throwing tool from Australian Aboriginal culture. Some boomerangs are designed to return to the thrower.",
+      "keywords": "boomerang throw australia aboriginal return tool"
+    },
+    {
+      "title": "Brain coral",
+      "text": "Brain coral is a type of hard coral with a surface that looks like the folds of a human brain. It grows slowly in warm tropical seas.",
+      "keywords": "brain coral reef sea tropical hard coral"
+    },
+    {
+      "title": "Burrow",
+      "text": "A burrow is a tunnel or hole dug by an animal to live in or to store food. Rabbits, foxes and moles all make burrows.",
+      "keywords": "burrow tunnel hole animal dig home rabbit"
+    },
+    {
+      "title": "Blackbird",
+      "text": "The blackbird is a songbird in which males are black with a yellow beak. It is common in gardens and parks across Europe.",
+      "keywords": "blackbird bird songbird garden europe black"
+    },
+    {
+      "title": "Bobsleigh",
+      "text": "Bobsleigh is a winter sport in which teams race a sled down an ice track. It is part of the Winter Olympic Games.",
+      "keywords": "bobsleigh sled winter sport ice track olympic"
+    },
+    {
+      "title": "Bolt of lightning",
+      "text": "A bolt of lightning is a single electric discharge in the sky. Lightning can heat the air around it hotter than the surface of the Sun.",
+      "keywords": "lightning bolt electric storm sky thunder heat"
+    },
+    {
+      "title": "Brazil nut",
+      "text": "The Brazil nut is a large seed from a tall tree in the Amazon rainforest. Its shell is very hard and it is rich in selenium.",
+      "keywords": "brazil nut amazon tree seed food rainforest"
+    },
+    {
+      "title": "Breakfast",
+      "text": "Breakfast is the first meal of the day, usually eaten after waking up. Typical breakfast foods include cereal, eggs, bread and fruit.",
+      "keywords": "breakfast meal morning food eggs cereal"
+    },
+    {
+      "title": "Brewing",
+      "text": "Brewing is the process of making beer by soaking grains, boiling them with hops and fermenting the liquid with yeast.",
+      "keywords": "brewing beer hops yeast grain fermentation"
+    },
+    {
+      "title": "Bagel",
+      "text": "A bagel is a dense, ring-shaped bread that is boiled before it is baked. It became popular in Jewish communities in Eastern Europe.",
+      "keywords": "bagel bread food ring boiled baked"
+    },
+    {
+      "title": "Ballot",
+      "text": "A ballot is a paper or digital form used to make a secret choice in an election. Voters mark their choice on the ballot.",
+      "keywords": "ballot vote election choice secret democracy"
+    },
+    {
+      "title": "Banjo",
+      "text": "The banjo is a stringed instrument with a round body covered in a drumhead. It is often played in folk, country and bluegrass music.",
+      "keywords": "banjo instrument strings music folk bluegrass"
+    }
+  ]
+}

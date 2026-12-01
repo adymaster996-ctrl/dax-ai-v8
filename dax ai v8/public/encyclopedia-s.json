@@ -1,0 +1,129 @@
+{
+  "topics": [
+    {
+      "title": "Salt",
+      "text": "Salt is a mineral used to season food. Table salt is sodium chloride.",
+      "keywords": "salt mineral food sodium seasoning"
+    },
+    {
+      "title": "Sand",
+      "text": "Sand is loose grains of rock, usually quartz, found on beaches and in deserts.",
+      "keywords": "sand beach desert grains quartz"
+    },
+    {
+      "title": "Saturn",
+      "text": "Saturn is the sixth planet from the Sun, famous for its rings made of ice and rock.",
+      "keywords": "saturn planet rings sun gas giant"
+    },
+    {
+      "title": "Scorpion",
+      "text": "The scorpion is an arachnid with pincers and a venomous tail.",
+      "keywords": "scorpion arachnid venom tail desert"
+    },
+    {
+      "title": "Seal",
+      "text": "The seal is a marine mammal that spends much of its life in water and rests on land or ice.",
+      "keywords": "seal marine mammal water ice"
+    },
+    {
+      "title": "Seaweed",
+      "text": "Seaweed is a type of marine algae that grows on rocks and in shallow seawater.",
+      "keywords": "seaweed algae sea marine plant"
+    },
+    {
+      "title": "Seed",
+      "text": "A seed is a plant structure that contains an embryo and can grow into a new plant.",
+      "keywords": "seed plant embryo grow"
+    },
+    {
+      "title": "Shark",
+      "text": "The shark is a fish with a skeleton made of cartilage and several rows of sharp teeth.",
+      "keywords": "shark fish teeth ocean predator"
+    },
+    {
+      "title": "Shell",
+      "text": "A shell is a hard outer covering that protects animals such as snails and turtles.",
+      "keywords": "shell hard protect snail turtle"
+    },
+    {
+      "title": "Sheep",
+      "text": "The sheep is a farm animal kept for wool and meat.",
+      "keywords": "sheep farm wool animal"
+    },
+    {
+      "title": "Snail",
+      "text": "The snail is a slow-moving mollusc with a coiled shell.",
+      "keywords": "snail mollusc shell slow garden"
+    },
+    {
+      "title": "Snake",
+      "text": "The snake is a legless reptile with a long body. Snakes live on every continent except Antarctica.",
+      "keywords": "snake reptile legless scales"
+    },
+    {
+      "title": "Snow",
+      "text": "Snow is ice crystals that fall from clouds in cold weather.",
+      "keywords": "snow ice crystals winter cold"
+    },
+    {
+      "title": "Soil",
+      "text": "Soil is the top layer of Earth where plants grow. It contains minerals, water, air and decayed matter.",
+      "keywords": "soil earth ground plants minerals"
+    },
+    {
+      "title": "Spain",
+      "text": "Spain is a country in south-western Europe. Its capital is Madrid.",
+      "keywords": "spain europe madrid country"
+    },
+    {
+      "title": "Spider",
+      "text": "The spider is an eight-legged arachnid that often spins webs to catch prey.",
+      "keywords": "spider arachnid web eight legs"
+    },
+    {
+      "title": "Sponge (animal)",
+      "text": "A sponge is a simple sea animal with a porous body.",
+      "keywords": "sponge sea animal porous ocean"
+    },
+    {
+      "title": "Squirrel",
+      "text": "The squirrel is a small rodent with a bushy tail that often lives in trees.",
+      "keywords": "squirrel rodent tree tail nuts"
+    },
+    {
+      "title": "Starfish",
+      "text": "The starfish is a marine animal with five arms, also called a sea star.",
+      "keywords": "starfish sea star marine arms"
+    },
+    {
+      "title": "Stork",
+      "text": "The stork is a large wading bird with a long beak and legs.",
+      "keywords": "stork bird wading beak legs"
+    },
+    {
+      "title": "Sugar",
+      "text": "Sugar is a sweet substance found in many foods. Table sugar is sucrose.",
+      "keywords": "sugar sweet sucrose food"
+    },
+    {
+      "title": "Sunflower",
+      "text": "The sunflower is a tall plant with large yellow flower heads that often turn towards the sun.",
+      "keywords": "sunflower plant yellow flower sun"
+    },
+    {
+      "title": "Swan",
+      "text": "The swan is a large waterbird with a long neck, usually white.",
+      "keywords": "swan bird water neck white"
+    },
+    {
+      "title": "Sweden",
+      "text": "Sweden is a country in northern Europe. Its capital is Stockholm.",
+      "keywords": "sweden europe stockholm scandinavia country"
+    },
+    {
+      "title": "Swimming",
+      "text": "Swimming is moving through water using the body, and it is a popular sport and exercise.",
+      "keywords": "swimming water sport exercise pool"
+    }
+  ]
+}

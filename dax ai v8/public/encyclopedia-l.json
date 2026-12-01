@@ -1,0 +1,129 @@
+{
+  "topics": [
+    {
+      "title": "Ladybird",
+      "text": "A ladybird is a small round beetle, often red with black spots, that eats aphids.",
+      "keywords": "ladybird ladybug beetle spots aphids insect"
+    },
+    {
+      "title": "Lagoon",
+      "text": "A lagoon is a shallow body of water separated from the sea by a sandbar or reef.",
+      "keywords": "lagoon water sea sandbar reef shallow"
+    },
+    {
+      "title": "Lake",
+      "text": "A lake is a large body of fresh or salt water surrounded by land.",
+      "keywords": "lake water land freshwater"
+    },
+    {
+      "title": "Lamp",
+      "text": "A lamp is a device that produces light, often using electricity.",
+      "keywords": "lamp light electricity bulb"
+    },
+    {
+      "title": "Language",
+      "text": "A language is a system of words and grammar used to communicate. There are thousands of languages in the world.",
+      "keywords": "language words grammar communicate speech"
+    },
+    {
+      "title": "Latitude",
+      "text": "Latitude is the distance north or south of the Equator, measured in degrees.",
+      "keywords": "latitude equator north south degrees map"
+    },
+    {
+      "title": "Lava",
+      "text": "Lava is molten rock that flows from a volcano onto Earth's surface.",
+      "keywords": "lava volcano molten rock eruption"
+    },
+    {
+      "title": "Leaf",
+      "text": "A leaf is the flat part of a plant where photosynthesis takes place.",
+      "keywords": "leaf plant photosynthesis green"
+    },
+    {
+      "title": "Leather",
+      "text": "Leather is a material made from animal skin that has been treated so it does not rot.",
+      "keywords": "leather skin material shoes bag"
+    },
+    {
+      "title": "Lemon",
+      "text": "The lemon is a yellow citrus fruit with sour juice.",
+      "keywords": "lemon citrus fruit sour yellow"
+    },
+    {
+      "title": "Lemur",
+      "text": "A lemur is a primate found mainly in Madagascar, with a long tail and large eyes.",
+      "keywords": "lemur primate madagascar tail eyes"
+    },
+    {
+      "title": "Lens",
+      "text": "A lens is a piece of transparent glass or plastic that bends light, used in glasses and cameras.",
+      "keywords": "lens glass light camera glasses"
+    },
+    {
+      "title": "Leopard",
+      "text": "The leopard is a large spotted cat from Africa and Asia. It is an excellent climber.",
+      "keywords": "leopard cat spots africa asia"
+    },
+    {
+      "title": "Lettuce",
+      "text": "Lettuce is a leafy green vegetable often eaten in salads.",
+      "keywords": "lettuce vegetable salad green leaves"
+    },
+    {
+      "title": "Lever",
+      "text": "A lever is a simple machine, a bar that turns around a fixed point to lift or move loads.",
+      "keywords": "lever machine simple bar lift force"
+    },
+    {
+      "title": "Libya",
+      "text": "Libya is a country in North Africa. Its capital is Tripoli.",
+      "keywords": "libya africa tripoli country"
+    },
+    {
+      "title": "Library",
+      "text": "A library is a place with books and other resources for reading and study.",
+      "keywords": "library books reading study"
+    },
+    {
+      "title": "Lighthouse",
+      "text": "A lighthouse is a tower with a bright light that warns ships of rocks and the coastline.",
+      "keywords": "lighthouse tower light ship coast warning"
+    },
+    {
+      "title": "Lithuania",
+      "text": "Lithuania is a country in north-east Europe on the Baltic Sea. Its capital is Vilnius.",
+      "keywords": "lithuania europe baltic vilnius country"
+    },
+    {
+      "title": "Llama",
+      "text": "The llama is a South American hoofed mammal related to camels. It is kept for wool and as a pack animal.",
+      "keywords": "llama south america camel wool pack animal"
+    },
+    {
+      "title": "Lobster",
+      "text": "A lobster is a large sea creature with a hard shell and two large claws.",
+      "keywords": "lobster sea shellfish claws crustacean"
+    },
+    {
+      "title": "London",
+      "text": "London is the capital of England and the United Kingdom. It sits on the River Thames.",
+      "keywords": "london england uk capital thames"
+    },
+    {
+      "title": "Longitude",
+      "text": "Longitude is the distance east or west of the prime meridian, measured in degrees.",
+      "keywords": "longitude meridian degrees map east west"
+    },
+    {
+      "title": "Lotus",
+      "text": "The lotus is a water plant with large flowers that grows in ponds and is valued in many Asian cultures.",
+      "keywords": "lotus water plant flower pond asia"
+    },
+    {
+      "title": "Lizard",
+      "text": "A lizard is a scaly reptile with four legs and a long tail. Most lizards are fast movers.",
+      "keywords": "lizard reptile scaly tail four legs"
+    }
+  ]
+}

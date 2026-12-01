@@ -1,0 +1,254 @@
+{
+  "topics": [
+    {
+      "title": "Aardvark",
+      "text": "The aardvark is a nocturnal African mammal that digs with strong claws and eats ants and termites with its long sticky tongue.",
+      "keywords": "aardvark animal africa ants termites burrow night"
+    },
+    {
+      "title": "Abacus",
+      "text": "An abacus is a counting tool with beads that slide along rods. It has been used for calculation for thousands of years in many cultures.",
+      "keywords": "abacus counting beads calculate tool maths history"
+    },
+    {
+      "title": "Acid",
+      "text": "An acid is a substance that releases hydrogen ions in water and has a pH below 7. Lemon juice and vinegar are common acids.",
+      "keywords": "acid acids ph lemon vinegar chemistry sour"
+    },
+    {
+      "title": "Adaptation",
+      "text": "An adaptation is a feature that helps a living thing survive in its environment. Examples include a camel's humps for storing fat and a polar bear's thick fur.",
+      "keywords": "adaptation adapt survive environment animal plant evolution"
+    },
+    {
+      "title": "Aeroplane",
+      "text": "An aeroplane is a powered aircraft with fixed wings that flies by moving air over its wings. Passenger aeroplanes carry people between cities and countries.",
+      "keywords": "aeroplane airplane plane aircraft fly wings flight"
+    },
+    {
+      "title": "Aircraft",
+      "text": "An aircraft is any machine that can fly, including aeroplanes, helicopters, gliders and balloons.",
+      "keywords": "aircraft flying machine plane helicopter glider flight"
+    },
+    {
+      "title": "Air",
+      "text": "Air is a mixture of gases surrounding Earth, mostly nitrogen with about 21 percent oxygen. Living things need air to survive.",
+      "keywords": "air atmosphere gas nitrogen oxygen breathe"
+    },
+    {
+      "title": "Albatross",
+      "text": "The albatross is a large seabird with very long wings that can glide over the ocean for hours without flapping.",
+      "keywords": "albatross seabird bird ocean wings glide"
+    },
+    {
+      "title": "Alligator",
+      "text": "An alligator is a large reptile with a broad, rounded snout, found mainly in the southeastern United States and China.",
+      "keywords": "alligator reptile crocodile snout swamp usa china"
+    },
+    {
+      "title": "Almond",
+      "text": "The almond is a nut from the almond tree, which is related to peaches and cherries. Almonds are eaten whole or made into milk and flour.",
+      "keywords": "almond nut tree food seed snack"
+    },
+    {
+      "title": "Alphabet",
+      "text": "An alphabet is a set of letters that represent the sounds of a language. The English alphabet has 26 letters.",
+      "keywords": "alphabet letters writing language english abc"
+    },
+    {
+      "title": "Altitude",
+      "text": "Altitude is the height of something above sea level. Air gets thinner at higher altitudes, which makes breathing harder.",
+      "keywords": "altitude height sea level mountain thin air"
+    },
+    {
+      "title": "Amphibian",
+      "text": "An amphibian is a cold-blooded animal that lives both on land and in water as an adult, such as frogs, toads and salamanders.",
+      "keywords": "amphibian frog toad salamander cold blooded water land"
+    },
+    {
+      "title": "Anatomy",
+      "text": "Anatomy is the study of the structure of living things, including the organs, bones and tissues of the body.",
+      "keywords": "anatomy body structure organs bones study biology"
+    },
+    {
+      "title": "Anchor",
+      "text": "An anchor is a heavy object lowered to the seabed by a chain or rope to keep a boat from drifting.",
+      "keywords": "anchor boat ship sea chain hold"
+    },
+    {
+      "title": "Ancient China",
+      "text": "Ancient China was home to some of the world's earliest civilisations along rivers such as the Yellow River. It developed writing, paper and the compass.",
+      "keywords": "ancient china chinese history dynasty paper compass"
+    },
+    {
+      "title": "Andes Mountains",
+      "text": "The Andes are the longest continental mountain range in the world, running along the western side of South America.",
+      "keywords": "andes mountains south america range long peaks"
+    },
+    {
+      "title": "Ape",
+      "text": "Apes are primates without tails, such as gorillas, chimpanzees, orangutans and gibbons. Humans are also apes.",
+      "keywords": "ape apes primate gorilla chimpanzee orangutan monkey"
+    },
+    {
+      "title": "Apple",
+      "text": "The apple is a sweet fruit from the apple tree. There are thousands of varieties, and apples are one of the most widely grown fruits.",
+      "keywords": "apple fruit tree sweet food variety"
+    },
+    {
+      "title": "Aquarium",
+      "text": "An aquarium is a tank or building where water animals and plants are kept and displayed to the public.",
+      "keywords": "aquarium fish tank water animals display"
+    },
+    {
+      "title": "Architecture",
+      "text": "Architecture is the art and science of designing buildings and other structures. Famous styles include Gothic, Roman and modern architecture.",
+      "keywords": "architecture building design style art structure"
+    },
+    {
+      "title": "Argentina",
+      "text": "Argentina is a country in South America. Its capital is Buenos Aires, and it is known for its grasslands, the pampas, and its tango music.",
+      "keywords": "argentina south america buenos aires tango pampas country"
+    },
+    {
+      "title": "Arithmetic",
+      "text": "Arithmetic is the branch of mathematics that deals with adding, subtracting, multiplying and dividing numbers.",
+      "keywords": "arithmetic maths numbers add subtract multiply divide"
+    },
+    {
+      "title": "Armadillo",
+      "text": "The armadillo is a mammal with a protective shell of bony plates. Many species live in Central and South America.",
+      "keywords": "armadillo mammal shell plates south america"
+    },
+    {
+      "title": "Art",
+      "text": "Art is the creation of works that express ideas, emotions or beauty, such as painting, drawing, sculpture and photography.",
+      "keywords": "art painting drawing sculpture creative artist"
+    },
+    {
+      "title": "Artificial intelligence",
+      "text": "Artificial intelligence, or AI, is technology that allows computers to perform tasks that normally need human thinking, such as recognising speech or solving problems.",
+      "keywords": "artificial intelligence ai computer technology machine learning"
+    },
+    {
+      "title": "Asia",
+      "text": "Asia is the largest continent, covering about a third of Earth's land. It includes countries such as China, India and Japan.",
+      "keywords": "asia continent largest china india japan"
+    },
+    {
+      "title": "Assembly line",
+      "text": "An assembly line is a manufacturing system where products are built step by step, with each worker doing one task. Henry Ford popularised it for cars in the early 1900s.",
+      "keywords": "assembly line factory manufacturing production ford cars"
+    },
+    {
+      "title": "Asteroid",
+      "text": "An asteroid is a rocky object that orbits the Sun, mostly found in the asteroid belt between Mars and Jupiter.",
+      "keywords": "asteroid rock space orbit sun belt mars jupiter"
+    },
+    {
+      "title": "Astronaut",
+      "text": "An astronaut is a person trained to travel and work in space. Astronauts live aboard spacecraft such as the International Space Station.",
+      "keywords": "astronaut space traveller nasa station spacecraft"
+    },
+    {
+      "title": "Astronomy",
+      "text": "Astronomy is the scientific study of stars, planets, galaxies and other objects in space.",
+      "keywords": "astronomy space stars planets galaxies science study"
+    },
+    {
+      "title": "Athletics",
+      "text": "Athletics is a group of sports including running, jumping and throwing. It is the core sport of the Olympic Games.",
+      "keywords": "athletics track running jumping throwing sport olympics"
+    },
+    {
+      "title": "Atmosphere",
+      "text": "The atmosphere is the layer of gases surrounding a planet. Earth's atmosphere protects life from harmful radiation and keeps the planet warm.",
+      "keywords": "atmosphere air layer gases earth planet protect"
+    },
+    {
+      "title": "Aurora",
+      "text": "An aurora is a natural light display in the sky, caused by charged particles from the Sun colliding with gases in Earth's atmosphere. It is called the northern lights near the Arctic.",
+      "keywords": "aurora northern lights southern lights sky colour arctic"
+    },
+    {
+      "title": "Austria",
+      "text": "Austria is a country in central Europe. Its capital is Vienna, and it is known for its mountains and classical music.",
+      "keywords": "austria european vienna mountains music country"
+    },
+    {
+      "title": "Avalanche",
+      "text": "An avalanche is a fast, sudden flow of snow down a mountain slope. It is most common in steep areas after heavy snowfall.",
+      "keywords": "avalanche snow mountain slope danger winter"
+    },
+    {
+      "title": "Avocado",
+      "text": "The avocado is a fruit with a large seed and creamy green flesh. It grows on trees in warm climates and is rich in healthy fats.",
+      "keywords": "avocado fruit green food seed healthy"
+    },
+    {
+      "title": "Axis of Earth",
+      "text": "Earth's axis is an imaginary line through the North and South Poles, around which the planet spins. It is tilted at about 23.5 degrees.",
+      "keywords": "axis earth rotation poles tilt spin imaginary"
+    },
+    {
+      "title": "Aztec Empire",
+      "text": "The Aztec Empire was a powerful civilisation in central Mexico from about 1428 to 1521. Its capital was Tenochtitlan, built on a lake.",
+      "keywords": "aztec empire mexico tenochtitlan civilisation history"
+    },
+    {
+      "title": "Auckland",
+      "text": "Auckland is the largest city in New Zealand, built on a region of volcanic fields and harbours on the North Island.",
+      "keywords": "auckland new zealand city north island harbour"
+    },
+    {
+      "title": "Antelope",
+      "text": "Antelopes are graceful hoofed mammals that live mainly in Africa and Asia. Many are fast runners that live in herds.",
+      "keywords": "antelope hoofed mammal africa asia herd fast running"
+    },
+    {
+      "title": "Antibody",
+      "text": "An antibody is a protein made by the immune system to find and fight specific germs, such as bacteria or viruses.",
+      "keywords": "antibody immune system protein germs fight disease"
+    },
+    {
+      "title": "Antibiotic",
+      "text": "An antibiotic is a medicine that kills or stops the growth of bacteria. Antibiotics do not work against viruses such as colds and flu.",
+      "keywords": "antibiotic medicine bacteria infection doctor penicillin"
+    },
+    {
+      "title": "Anthem",
+      "text": "An anthem is a formal song that represents a country, group or event. Many countries have a national anthem played at official ceremonies.",
+      "keywords": "anthem song national country music ceremony"
+    },
+    {
+      "title": "Ant",
+      "text": "Ants are small insects that live in organised colonies. Many species work together to find food and build nests.",
+      "keywords": "ant ants insect colony nest food teamwork"
+    },
+    {
+      "title": "Aviation",
+      "text": "Aviation is the design, building and flying of aircraft. It includes commercial airlines, private flying and military aircraft.",
+      "keywords": "aviation flying aircraft airline pilot flight"
+    },
+    {
+      "title": "Ancient Egypt writing",
+      "text": "The ancient Egyptians wrote using hieroglyphs, a system of picture-based symbols carved into stone or painted on papyrus.",
+      "keywords": "ancient egypt hieroglyphs writing symbols papyrus history"
+    },
+    {
+      "title": "Ancient Rome aqueducts",
+      "text": "Roman aqueducts were stone channels that carried fresh water from hills into cities. Some are still standing in Europe today.",
+      "keywords": "aqueduct roman rome water stone channel history"
+    },
+    {
+      "title": "Asthma",
+      "text": "Asthma is a long-term condition that makes airways narrow and swollen, causing wheezing and difficulty breathing. It can be controlled with medicine.",
+      "keywords": "asthma breathing airways wheeze condition health"
+    },
+    {
+      "title": "Arctic",
+      "text": "The Arctic is the region around the North Pole. It is covered mostly by sea ice and is home to polar bears, seals and walruses.",
+      "keywords": "arctic north pole sea ice polar bear region cold"
+    }
+  ]
+}

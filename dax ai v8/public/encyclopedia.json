@@ -1,0 +1,484 @@
+{
+  "topics": [
+    {
+      "title": "Seasons",
+      "text": "Seasons happen because Earth is tilted on its axis, so different parts of the planet receive more or less direct sunlight during the year.",
+      "keywords": "season seasons summer winter autumn spring tilt axis"
+    },
+    {
+      "title": "Earthquake",
+      "text": "An earthquake is a sudden shaking of the ground caused by the movement of tectonic plates or faults in Earth's crust.",
+      "keywords": "earthquake quake shaking tremor fault tectonic plates seismic"
+    },
+    {
+      "title": "Tsunami",
+      "text": "A tsunami is a large series of ocean waves caused by a sudden movement of the sea floor, such as an earthquake under the water.",
+      "keywords": "tsunami wave waves ocean sea floor"
+    },
+    {
+      "title": "Hurricane",
+      "text": "A hurricane is a very strong tropical storm with fast winds and heavy rain. It forms over warm ocean water and is called a typhoon in the western Pacific.",
+      "keywords": "hurricane storm cyclone typhoon tropical wind"
+    },
+    {
+      "title": "Lightning",
+      "text": "Lightning is a huge spark of electricity in the sky. It happens when electric charges build up in clouds and then discharge, often during thunderstorms.",
+      "keywords": "lightning thunder storm electricity spark cloud"
+    },
+    {
+      "title": "Wind",
+      "text": "Wind is air moving from an area of high pressure to an area of low pressure. Uneven heating of the Earth's surface by the Sun causes these differences.",
+      "keywords": "wind air pressure breeze gust weather"
+    },
+    {
+      "title": "Clouds",
+      "text": "Clouds are made of tiny water droplets or ice crystals floating in the air. They form when warm air rises, cools and the water vapour condenses.",
+      "keywords": "cloud clouds condensation droplets vapour sky"
+    },
+    {
+      "title": "Desert",
+      "text": "A desert is a dry region that receives very little rain, usually less than about 250 millimetres a year. Deserts can be hot or cold.",
+      "keywords": "desert dry sand arid rain hot cold"
+    },
+    {
+      "title": "The Sahara",
+      "text": "The Sahara is the largest hot desert in the world. It covers much of North Africa.",
+      "keywords": "sahara desert africa north largest hot sand"
+    },
+    {
+      "title": "Rainforest",
+      "text": "A rainforest is a forest with heavy rainfall all year. Rainforests are home to a very large number of plant and animal species.",
+      "keywords": "rainforest forest jungle rain biodiversity tropical"
+    },
+    {
+      "title": "Glacier",
+      "text": "A glacier is a large, slow-moving mass of ice formed from compacted snow over many years. Glaciers can carve out valleys as they move.",
+      "keywords": "glacier ice snow mountain slow valley"
+    },
+    {
+      "title": "Coral reef",
+      "text": "A coral reef is an underwater structure built by tiny animals called coral polyps. Reefs are home to many types of fish and sea creatures.",
+      "keywords": "coral reef ocean sea polyp fish underwater"
+    },
+    {
+      "title": "Great Barrier Reef",
+      "text": "The Great Barrier Reef is the largest coral reef system in the world. It lies off the coast of Queensland, Australia.",
+      "keywords": "great barrier reef australia queensland coral largest"
+    },
+    {
+      "title": "Ecosystem",
+      "text": "An ecosystem is a community of living things and their environment, including plants, animals, water, soil and air, all interacting with each other.",
+      "keywords": "ecosystem habitat environment community living nature"
+    },
+    {
+      "title": "Carbon cycle",
+      "text": "The carbon cycle is the movement of carbon through the air, oceans, soil and living things. Plants take in carbon dioxide, and animals and burning release it again.",
+      "keywords": "carbon cycle carbon dioxide co2 air plants breathing"
+    },
+    {
+      "title": "Renewable energy",
+      "text": "Renewable energy comes from sources that are naturally replaced, such as sunlight, wind, water and geothermal heat.",
+      "keywords": "renewable energy solar wind hydro green sustainable"
+    },
+    {
+      "title": "Solar power",
+      "text": "Solar power turns sunlight into electricity using solar panels. The panels contain materials that release electrons when light hits them.",
+      "keywords": "solar power panel panels electricity sunlight photovoltaic"
+    },
+    {
+      "title": "Cell",
+      "text": "A cell is the smallest unit of life. Every living thing is made of one or more cells, and cells contain a nucleus that controls their activities.",
+      "keywords": "cell cells life nucleus biology organism"
+    },
+    {
+      "title": "Bacteria",
+      "text": "Bacteria are tiny single-celled organisms. Most are harmless, some help us digest food, and a few cause diseases.",
+      "keywords": "bacteria germ microbe microorganism disease single-celled"
+    },
+    {
+      "title": "Virus",
+      "text": "A virus is a tiny particle that needs a host cell to multiply. Viruses cause illnesses such as colds and flu.",
+      "keywords": "virus viruses infection germ flu cold host"
+    },
+    {
+      "title": "Human brain",
+      "text": "The brain is the control centre of the body. It processes information from the senses, controls movement and stores memories.",
+      "keywords": "brain nervous system thinking memory neurons control"
+    },
+    {
+      "title": "Skeleton",
+      "text": "The human skeleton is a framework of bones that supports the body, protects organs and works with muscles to allow movement. Adults have 206 bones.",
+      "keywords": "skeleton bones bone framework support body adult"
+    },
+    {
+      "title": "Lungs",
+      "text": "The lungs are organs that take in oxygen from the air and remove carbon dioxide from the blood when we breathe out.",
+      "keywords": "lungs breathing breathe oxygen respiration air"
+    },
+    {
+      "title": "Digestive system",
+      "text": "The digestive system breaks down food into nutrients the body can absorb. It includes the mouth, stomach, intestines and other organs.",
+      "keywords": "digestion digestive system stomach food nutrients intestine"
+    },
+    {
+      "title": "Blood",
+      "text": "Blood carries oxygen, nutrients and waste around the body. It is pumped by the heart through blood vessels.",
+      "keywords": "blood circulation vessels red cells oxygen body"
+    },
+    {
+      "title": "Mammal",
+      "text": "A mammal is an animal with hair or fur that feeds its young with milk. Humans, dogs and whales are all mammals.",
+      "keywords": "mammal animal fur milk warm blooded whale dog"
+    },
+    {
+      "title": "Bird",
+      "text": "A bird is a warm-blooded animal with feathers and wings. Most birds can fly, and all birds lay eggs.",
+      "keywords": "bird birds feathers wings eggs fly animal"
+    },
+    {
+      "title": "Reptile",
+      "text": "A reptile is a cold-blooded animal with scaly skin that lays eggs on land. Snakes, lizards, turtles and crocodiles are reptiles.",
+      "keywords": "reptile snake lizard turtle crocodile scales cold blooded"
+    },
+    {
+      "title": "Insect",
+      "text": "An insect is a small animal with six legs and a body divided into three parts: head, thorax and abdomen. Insects are the largest group of animals.",
+      "keywords": "insect bug six legs ant bee beetle"
+    },
+    {
+      "title": "Dinosaur",
+      "text": "Dinosaurs were reptiles that lived on land for about 165 million years. Most died out about 66 million years ago, but birds are their living relatives.",
+      "keywords": "dinosaur dinosaurs extinct fossil reptile prehistoric"
+    },
+    {
+      "title": "Evolution",
+      "text": "Evolution is the gradual change in living things over many generations. Animals and plants with traits that help them survive are more likely to pass those traits on.",
+      "keywords": "evolution natural selection darwin species change adapt"
+    },
+    {
+      "title": "Atomic number",
+      "text": "The atomic number is the number of protons in the nucleus of an atom. It decides which element the atom is.",
+      "keywords": "atomic number protons element nucleus chemistry"
+    },
+    {
+      "title": "Periodic table",
+      "text": "The periodic table arranges all known chemical elements in rows and columns by their atomic number and properties.",
+      "keywords": "periodic table elements chemistry chemical atoms"
+    },
+    {
+      "title": "Carbon",
+      "text": "Carbon is a chemical element that is the basis of all known life. It can form many compounds, including diamonds and graphite.",
+      "keywords": "carbon element chemistry diamond graphite life"
+    },
+    {
+      "title": "Iron",
+      "text": "Iron is a metal used to make steel. It is also needed by the blood to carry oxygen.",
+      "keywords": "iron metal steel element blood magnetic"
+    },
+    {
+      "title": "Newton's laws of motion",
+      "text": "Newton's three laws describe how forces change motion. An object stays at rest or keeps moving unless a force acts on it, force equals mass times acceleration, and every action has an equal and opposite reaction.",
+      "keywords": "newton laws motion force inertia action reaction physics"
+    },
+    {
+      "title": "Speed",
+      "text": "Speed is how fast something moves, found by dividing the distance travelled by the time taken.",
+      "keywords": "speed velocity distance time fast moves"
+    },
+    {
+      "title": "Sound",
+      "text": "Sound is a vibration that travels through a material, such as air, water or solids. It needs a medium and cannot travel through empty space.",
+      "keywords": "sound vibration waves hearing noise echo"
+    },
+    {
+      "title": "Light",
+      "text": "Light is a form of energy that travels in waves and can be seen by the eye. It travels very fast, about 300,000 kilometres per second in a vacuum.",
+      "keywords": "light energy wave speed sun visible photon"
+    },
+    {
+      "title": "Ancient Egypt",
+      "text": "Ancient Egypt was a civilisation along the Nile River for thousands of years. It was known for pyramids, hieroglyphs and its pharaohs.",
+      "keywords": "egypt egyptian pyramid pharaoh hieroglyph nile ancient"
+    },
+    {
+      "title": "Roman Empire",
+      "text": "The Roman Empire was a large state based in Rome that controlled much of Europe, North Africa and the Middle East. It lasted from 27 BCE until the late 5th century in the West.",
+      "keywords": "roman rome empire ancient caesar emperor europe"
+    },
+    {
+      "title": "Printing press",
+      "text": "The printing press, developed by Johannes Gutenberg in about 1440, used movable metal type to make books quickly. It helped spread knowledge across Europe.",
+      "keywords": "printing press gutenberg books print history"
+    },
+    {
+      "title": "Internet",
+      "text": "The internet is a worldwide network of computers that share information using common rules called protocols.",
+      "keywords": "internet network web computer online connection"
+    },
+    {
+      "title": "Computer",
+      "text": "A computer is a machine that follows instructions to process data. It has hardware, such as a processor and memory, and software, such as programs.",
+      "keywords": "computer hardware software processor memory program"
+    },
+    {
+      "title": "Africa",
+      "text": "Africa is the second-largest continent in the world. It has more than 50 countries and is home to the Nile and Congo rivers.",
+      "keywords": "africa continent country nile congo"
+    },
+    {
+      "title": "Antarctica",
+      "text": "Antarctica is the coldest, windiest and driest continent. It is covered almost entirely by ice and has no permanent population.",
+      "keywords": "antarctica south pole ice cold continent"
+    },
+    {
+      "title": "The Nile",
+      "text": "The Nile is one of the longest rivers in the world, flowing north through north-east Africa into the Mediterranean Sea.",
+      "keywords": "nile river egypt africa longest flows"
+    },
+    {
+      "title": "Mars",
+      "text": "Mars is the fourth planet from the Sun. It is smaller than Earth and often called the Red Planet because of iron oxide on its surface.",
+      "keywords": "mars planet red fourth solar system"
+    },
+    {
+      "title": "Jupiter",
+      "text": "Jupiter is the largest planet in the Solar System. It is a gas giant with a Great Red Spot, a giant storm larger than Earth.",
+      "keywords": "jupiter planet largest gas giant storm solar system"
+    },
+    {
+      "title": "Stars",
+      "text": "A star is a huge ball of hot gas that produces light and heat through nuclear fusion. The Sun is a star.",
+      "keywords": "star stars sun fusion gas light heat galaxy"
+    },
+    {
+      "title": "Galaxy",
+      "text": "A galaxy is a huge system of stars, gas, dust and dark matter held together by gravity. The Milky Way is the galaxy that contains Earth.",
+      "keywords": "galaxy milky way stars space universe"
+    },
+    {
+      "title": "Black hole",
+      "text": "A black hole is a region of space where gravity is so strong that nothing, not even light, can escape from it.",
+      "keywords": "black hole gravity space light escape"
+    },
+    {
+      "title": "Telescope",
+      "text": "A telescope is an instrument that makes distant objects look bigger and clearer. Telescopes can collect light or other signals from space.",
+      "keywords": "telescope space stars astronomy lens view"
+    },
+    {
+      "title": "Olympic Games",
+      "text": "The Olympic Games are an international sports event held every four years, with summer and winter versions. The modern Games began in 1896.",
+      "keywords": "olympics olympic games sport athletes four years"
+    },
+    {
+      "title": "Democracy in ancient Athens",
+      "text": "Athens in ancient Greece is often called the birthplace of democracy. Its citizens, a limited group of men, voted directly on laws.",
+      "keywords": "athens democracy greek greece ancient vote citizens"
+    },
+    {
+      "title": "Fractions",
+      "text": "A fraction shows part of a whole. The top number (numerator) is how many parts you have, and the bottom number (denominator) is how many equal parts the whole is split into. To add fractions, the denominators must be the same.",
+      "keywords": "fraction fractions numerator denominator part whole maths"
+    },
+    {
+      "title": "Percentage",
+      "text": "A percentage is a number out of 100, shown with the % sign. To find 20% of 50, multiply 50 by 0.2 to get 10.",
+      "keywords": "percentage percent percentages out of 100 maths discount"
+    },
+    {
+      "title": "Prime number",
+      "text": "A prime number is a whole number greater than 1 that has only two factors: 1 and itself. Examples are 2, 3, 5, 7 and 11.",
+      "keywords": "prime number primes factors maths divisible"
+    },
+    {
+      "title": "Area",
+      "text": "Area is the amount of surface inside a flat shape, measured in square units. A rectangle's area is its length multiplied by its width.",
+      "keywords": "area surface square units rectangle maths measure"
+    },
+    {
+      "title": "Angles",
+      "text": "An angle is the amount of turn between two lines that meet at a point. A right angle is 90 degrees, and a straight line is 180 degrees.",
+      "keywords": "angle angles degrees right angle straight line maths"
+    },
+    {
+      "title": "Algebra",
+      "text": "Algebra uses letters to stand for numbers we do not yet know. For example, in x + 5 = 12, x is 7.",
+      "keywords": "algebra letters variable equation x unknown maths"
+    },
+    {
+      "title": "Mean, median and mode",
+      "text": "The mean is the average of a set of numbers. The median is the middle value when numbers are in order, and the mode is the value that appears most often.",
+      "keywords": "mean median mode average statistics data maths"
+    },
+    {
+      "title": "Triangle",
+      "text": "A triangle is a shape with three straight sides and three angles. The angles inside any triangle always add up to 180 degrees.",
+      "keywords": "triangle shape sides angles maths 180"
+    },
+    {
+      "title": "Circle",
+      "text": "A circle is a round shape where every point on the edge is the same distance from the centre. Its circumference is pi times its diameter.",
+      "keywords": "circle round centre radius diameter circumference maths"
+    },
+    {
+      "title": "Solid, liquid and gas",
+      "text": "Solids keep a fixed shape and volume. Liquids keep a fixed volume but take the shape of their container. Gases spread out to fill any space they are in.",
+      "keywords": "solid liquid gas states of matter particles science"
+    },
+    {
+      "title": "Evaporation and condensation",
+      "text": "Evaporation is when a liquid turns into a gas, for example when a puddle dries. Condensation is when a gas cools and turns back into a liquid, for example droplets on a cold glass.",
+      "keywords": "evaporation condensation liquid gas water science"
+    },
+    {
+      "title": "Force",
+      "text": "A force is a push or a pull that can change how an object moves, stops or changes shape. Force is measured in newtons.",
+      "keywords": "force push pull newton motion science"
+    },
+    {
+      "title": "Friction",
+      "text": "Friction is a force that slows down moving objects when two surfaces rub together. It also makes it possible to grip things and to stop a bike.",
+      "keywords": "friction force slow surfaces rub science"
+    },
+    {
+      "title": "Energy",
+      "text": "Energy is the ability to do work or cause change. It can take many forms, such as heat, light, sound, movement and chemical energy, and it can be transferred from one form to another.",
+      "keywords": "energy forms heat light sound movement science"
+    },
+    {
+      "title": "Food web",
+      "text": "A food web shows many food chains linked together in an ecosystem. Arrows point from the food to the animal that eats it.",
+      "keywords": "food web food chain ecosystem predator prey science"
+    },
+    {
+      "title": "Cells in plants and animals",
+      "text": "Plant and animal cells both have a nucleus, a cell membrane and cytoplasm. Plant cells also have a cell wall and chloroplasts, and usually a large vacuole.",
+      "keywords": "plant cell animal cell nucleus chloroplast cell wall science biology"
+    },
+    {
+      "title": "Magnetism and poles",
+      "text": "A magnet has a north pole and a south pole. Opposite poles attract each other, and matching poles push each other away.",
+      "keywords": "magnet poles north south attract repel science"
+    },
+    {
+      "title": "States of the Moon",
+      "text": "The Moon appears to change shape over about 29.5 days. These changing shapes are called phases, and they happen because we see different amounts of its sunlit side.",
+      "keywords": "moon phases shape crescent full new science"
+    },
+    {
+      "title": "Stone Age",
+      "text": "The Stone Age is the earliest period of human history, when people made tools mainly from stone. It lasted for millions of years before metal tools were made.",
+      "keywords": "stone age prehistory tools history early humans"
+    },
+    {
+      "title": "Ancient Greece",
+      "text": "Ancient Greece was a civilisation known for philosophy, theatre, the Olympic Games and early democracy. Its city-states included Athens and Sparta.",
+      "keywords": "ancient greece greek athens sparta history philosophy"
+    },
+    {
+      "title": "Vikings",
+      "text": "The Vikings were seafaring people from Scandinavia who explored, traded and raided across Europe from about 800 to 1100 CE.",
+      "keywords": "vikings norse scandinavia history explorers"
+    },
+    {
+      "title": "Industrial Revolution",
+      "text": "The Industrial Revolution was a period from the late 1700s when machines, factories and steam power changed how goods were made and how people lived and worked.",
+      "keywords": "industrial revolution factories steam machines history"
+    },
+    {
+      "title": "World War I",
+      "text": "World War I was a global conflict from 1914 to 1918. It was fought mainly in Europe and ended with the Allied victory.",
+      "keywords": "world war one ww1 1914 1918 history war"
+    },
+    {
+      "title": "World War II",
+      "text": "World War II was a global conflict from 1939 to 1945. It involved most of the world's nations and ended with the defeat of Germany, Italy and Japan.",
+      "keywords": "world war two ww2 1939 1945 history war"
+    },
+    {
+      "title": "Silk Road",
+      "text": "The Silk Road was a network of trade routes linking China with the Middle East and Europe. It carried goods, ideas and religions for many centuries.",
+      "keywords": "silk road trade routes china history traders"
+    },
+    {
+      "title": "Ancient Rome",
+      "text": "Ancient Rome began as a city on the Italian peninsula. Its Republic and later Empire built roads, aqueducts and laws that still influence the world.",
+      "keywords": "ancient rome roman republic empire history"
+    },
+    {
+      "title": "Continents",
+      "text": "There are seven continents: Africa, Antarctica, Asia, Australia (Oceania), Europe, North America and South America.",
+      "keywords": "continent continents seven geography world"
+    },
+    {
+      "title": "Oceans",
+      "text": "Earth has five oceans: the Pacific, Atlantic, Indian, Southern and Arctic. Together they cover about 71 percent of the planet's surface.",
+      "keywords": "ocean oceans pacific atlantic indian arctic geography"
+    },
+    {
+      "title": "Mountains",
+      "text": "Mountains are large landforms that rise high above the surrounding land. They are often formed when tectonic plates push against each other.",
+      "keywords": "mountain mountains landform peak tectonic geography"
+    },
+    {
+      "title": "Rivers",
+      "text": "A river is a large natural stream of water that flows towards a lake, sea or ocean. Rivers shape the land as they carve valleys over time.",
+      "keywords": "river rivers stream flow valley geography water"
+    },
+    {
+      "title": "The Equator",
+      "text": "The Equator is an imaginary line that circles the middle of the Earth, halfway between the North and South Poles. It divides the Earth into the Northern and Southern Hemispheres.",
+      "keywords": "equator hemisphere north south imaginary line geography"
+    },
+    {
+      "title": "Time zones",
+      "text": "Time zones divide the world into regions that share the same time. The Earth turns once every 24 hours, so there are 24 main time zones.",
+      "keywords": "time zone time zones earth rotation geography"
+    },
+    {
+      "title": "Australia",
+      "text": "Australia is a country and continent in the southern hemisphere. It is known for its unique wildlife, such as kangaroos and koalas, and its large deserts.",
+      "keywords": "australia country continent kangaroo koala geography"
+    },
+    {
+      "title": "Japan",
+      "text": "Japan is an island country in East Asia made of four main islands. Its capital is Tokyo, and it is known for its mountains, technology and culture.",
+      "keywords": "japan tokyo asia island country geography"
+    },
+    {
+      "title": "Noun",
+      "text": "A noun is a word that names a person, place, thing or idea. Examples are teacher, Paris, table and happiness.",
+      "keywords": "noun nouns naming word grammar english"
+    },
+    {
+      "title": "Verb",
+      "text": "A verb is a word that shows an action or a state of being. Examples are run, think and is.",
+      "keywords": "verb verbs action grammar english"
+    },
+    {
+      "title": "Adjective",
+      "text": "An adjective is a word that describes a noun. In the phrase 'a red bike', red is the adjective.",
+      "keywords": "adjective adjectives describing word grammar english"
+    },
+    {
+      "title": "Paragraph",
+      "text": "A paragraph is a group of sentences about one main idea. Starting a new paragraph helps the reader follow the structure of a piece of writing.",
+      "keywords": "paragraph writing structure english sentences"
+    },
+    {
+      "title": "Metaphor",
+      "text": "A metaphor describes something by saying it is something else, without using like or as. For example, 'the classroom was a zoo' is a metaphor.",
+      "keywords": "metaphor figurative language simile english"
+    },
+    {
+      "title": "Poetry",
+      "text": "Poetry is writing that often uses rhythm, rhyme and imagery to express feelings or ideas. It is often arranged in lines and stanzas.",
+      "keywords": "poetry poem rhyme rhythm stanza english literature"
+    },
+    {
+      "title": "Synonyms and antonyms",
+      "text": "A synonym is a word with the same or almost the same meaning as another word. An antonym is a word with the opposite meaning.",
+      "keywords": "synonym antonym word meaning english vocabulary"
+    }
+  ]
+}

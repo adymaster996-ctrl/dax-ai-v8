@@ -1,0 +1,129 @@
+{
+  "topics": [
+    {
+      "title": "Uganda",
+      "text": "Uganda is a country in East Africa. Its capital is Kampala.",
+      "keywords": "uganda africa kampala country"
+    },
+    {
+      "title": "Ukraine",
+      "text": "Ukraine is a country in Eastern Europe. Its capital is Kyiv.",
+      "keywords": "ukraine europe kyiv country"
+    },
+    {
+      "title": "Ukulele",
+      "text": "The ukulele is a small four-stringed guitar-like instrument, originally from Hawaii.",
+      "keywords": "ukulele instrument strings hawaii music"
+    },
+    {
+      "title": "Ultrasound",
+      "text": "Ultrasound is sound at frequencies too high for humans to hear. It is used in medicine to create images of the body.",
+      "keywords": "ultrasound sound high frequency medical scan"
+    },
+    {
+      "title": "Ultraviolet light",
+      "text": "Ultraviolet light is invisible light with a shorter wavelength than visible light. It can cause sunburn.",
+      "keywords": "ultraviolet uv light sun sunburn"
+    },
+    {
+      "title": "Umbrella",
+      "text": "An umbrella is a folding frame covered with fabric that protects people from rain or sun.",
+      "keywords": "umbrella rain protection fabric"
+    },
+    {
+      "title": "Umami",
+      "text": "Umami is one of the five basic tastes, often described as savoury.",
+      "keywords": "umami taste savoury flavour food"
+    },
+    {
+      "title": "Umpire",
+      "text": "An umpire is an official who enforces the rules of a sport.",
+      "keywords": "umpire referee sport rules official"
+    },
+    {
+      "title": "Unicorn (mythical)",
+      "text": "The unicorn is a mythical horse-like creature with a single horn on its head. It appears in legends from many cultures.",
+      "keywords": "unicorn myth legend horn horse"
+    },
+    {
+      "title": "Unicycle",
+      "text": "A unicycle is a one-wheeled cycle that is ridden by balancing and pedalling.",
+      "keywords": "unicycle wheel cycle balance circus"
+    },
+    {
+      "title": "United Arab Emirates",
+      "text": "The United Arab Emirates is a federation of seven states in the Arabian Peninsula. Its capital is Abu Dhabi.",
+      "keywords": "uae united arab emirates abu dhabi country"
+    },
+    {
+      "title": "Uniform",
+      "text": "A uniform is a set of clothes worn by members of a group, such as a school or an army.",
+      "keywords": "uniform clothes school army group"
+    },
+    {
+      "title": "Underground railway",
+      "text": "An underground railway is a train system that runs in tunnels beneath a city.",
+      "keywords": "underground railway subway metro tunnel train"
+    },
+    {
+      "title": "Universe",
+      "text": "The universe is everything that exists, including all space, time, matter and energy.",
+      "keywords": "universe space everything galaxies cosmos"
+    },
+    {
+      "title": "University",
+      "text": "A university is an institution of higher education that offers degrees and carries out research.",
+      "keywords": "university college degree research study"
+    },
+    {
+      "title": "Uranium",
+      "text": "Uranium is a radioactive metal used as fuel in nuclear power stations.",
+      "keywords": "uranium metal radioactive nuclear fuel element"
+    },
+    {
+      "title": "Uranus",
+      "text": "Uranus is the seventh planet from the Sun, an ice giant that rotates on its side.",
+      "keywords": "uranus planet ice giant sun solar system"
+    },
+    {
+      "title": "Uruguay",
+      "text": "Uruguay is a country in South America. Its capital is Montevideo.",
+      "keywords": "uruguay south america montevideo country"
+    },
+    {
+      "title": "Ursa Major",
+      "text": "Ursa Major is a constellation that contains the well-known Big Dipper shape.",
+      "keywords": "ursa major constellation big dipper stars"
+    },
+    {
+      "title": "Urn",
+      "text": "An urn is a vase-like container, often used to hold ashes or ancient remains.",
+      "keywords": "urn vase container ashes ancient"
+    },
+    {
+      "title": "Utensil",
+      "text": "A utensil is a tool used in cooking or eating, such as a spoon, fork or knife.",
+      "keywords": "utensil tool cooking eating spoon fork"
+    },
+    {
+      "title": "Upholstery",
+      "text": "Upholstery is soft padding and fabric covering on furniture such as sofas and chairs.",
+      "keywords": "upholstery furniture sofa chair fabric"
+    },
+    {
+      "title": "Utopia",
+      "text": "A utopia is an imagined perfect society where everything is ideal.",
+      "keywords": "utopia perfect society imagined ideal"
+    },
+    {
+      "title": "Uzbekistan",
+      "text": "Uzbekistan is a country in Central Asia. Its capital is Tashkent.",
+      "keywords": "uzbekistan central asia tashkent country"
+    },
+    {
+      "title": "Urbanisation",
+      "text": "Urbanisation is the growth of towns and cities as more people move to live in them.",
+      "keywords": "urbanisation city growth town population"
+    }
+  ]
+}
